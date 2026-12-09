@@ -1,24 +1,24 @@
 # Creating Longer Songs
 
-> Learn how to extend your compositions beyond the initial generation on [MakeBestMusic](https://makebestmusic.com)
+> Learn how to extend your compositions up to 8 minutes on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-While initial AI generations produce shorter clips, MakeBestMusic provides powerful tools to create full-length compositions. Using the **Extend Music** and **Get Whole Song** features, you can build songs that exceed 10 minutes in length.
+While initial tracks produce shorter clips, [MakeBestMusic](https://makebestmusic.com/) provides tools to build full-length songs. Using **Extend** and **Get Whole Song**, you can expand your compositions up to **8 minutes** in length.
 
-## Two Methods for Longer Songs
+## Two Steps for Longer Songs
 
-### Method 1: Extend Music
+### Step A: Extend Music
 
-The [Extend Music](https://makebestmusic.com/app/create-music-new) feature allows you to add new content to an existing song.
+Inside [Create Music](https://makebestmusic.com/app/create-music-new), **Extend** lets you append new musical segments to an existing track.
 
 #### How It Works
 
-1. **Select Your Song**: Choose an existing track you want to extend
-2. **Click Extend**: Access the Extend button on your chosen track
-3. **Add New Content**: Enter new lyrics and style preferences
-4. **Set Timestamp**: Choose the "Extend from" point (cannot exceed current duration)
-5. **Generate**: Create extended versions (generates 2 variations for 3 credits)
+1. **Select Your Song**: Choose an existing track in your library
+2. **Click Extend**: Open the **Extend** option on your track
+3. **Add New Content**: Enter new lyrics and keep the auto-populated style prompt consistent
+4. **Set Extension Start Point**: Choose the exact timestamp where the new segment begins (within the current track duration)
+5. **Click Create**: Produces two new extension segments labeled with the **`Extend Song`** tag
 
 #### Best Practices for Extending
 
@@ -29,26 +29,25 @@ The [Extend Music](https://makebestmusic.com/app/create-music-new) feature allow
 | Match energy levels appropriately | Jump from calm to intense abruptly |
 | Keep lyrical themes coherent | Introduce unrelated topics |
 
-### Method 2: Get Whole Song
+### Step B: Get Whole Song
 
-After extending a track, use **Get Whole Song** to merge everything into a seamless composition.
+Remember that an **`Extend Song`** output is only the newly added segment. Use **Get Whole Song** to merge it with your original track.
 
 #### Process
 
-1. Complete your extension(s)
-2. Click "Get Whole Song"
-3. The system generates a complete, integrated track
-4. All segments blend together naturally
+1. Pick your favorite **`Extend Song`** variation
+2. Open its **`More Options (...)`** menu and click **`Get Whole Song`**
+3. MakeBestMusic merges the original audio and extension into one unified track labeled **`Merge Song`**
+4. Reuse **Extend** on the **`Merge Song`** track if you want to build even further (up to 8 minutes total)
 
-## Step-by-Step: Building a 5-Minute Song
+## Step-by-Step: Building a 4-Minute Song
 
 ### Step 1: Create Initial Segment
 
-Start with a strong foundation using the [Create Music](https://makebestmusic.com/app/create-music-new) feature:
+Start with a strong foundation in [Create Music](https://makebestmusic.com/app/create-music-new):
 
-```
+```text
 [Intro]
-(Instrumental opening)
 
 [Verse 1]
 Morning light breaks through my window
@@ -63,18 +62,16 @@ Rise up, let your spirit soar
 This is what we're living for
 ```
 
-**Style:**
-```
-Inspirational pop rock, acoustic guitar intro
-Building energy, male vocals with conviction
-Tempo: 110 BPM, emotional crescendo
+**Styles (Optional):**
+```text
+Inspirational pop rock, acoustic guitar intro, building energy, passionate male vocal, 110 BPM, emotional crescendo
 ```
 
 ### Step 2: Extend with Second Section
 
-After generating, click Extend and add:
+After creating the base track, click **Extend** and add:
 
-```
+```text
 [Verse 2]
 Shadows fade when you face them head on
 Strength you never knew was there all along
@@ -89,51 +86,49 @@ This is what we're living for
 ```
 
 **Extend Settings:**
-- Maintain same style
-- Set "Extend from" to end of first segment
-- Keep energy building
+- Keep the auto-populated style prompt intact
+- Set **Extension Start Point** near the end of the first chorus
+- Keep the energy building naturally
 
 ### Step 3: Add Bridge and Final Chorus
 
 Extend again with climactic content:
 
-```
+```text
 [Bridge]
-(Let the music swell)
 We've come so far, we've come so far
 Look at who we are
 Stars in our eyes, fire in our hearts
-Nothing gonna tear us apart
+Nothing's gonna tear us apart
 
-[Final Chorus - Key Change]
+[Final Chorus]
 Rise up, reach for the sky
 No more fear, it's time to fly
 Rise up, let your spirit soar
 This is what we're living for
-This is what we're living for!
+This is what we're living for
 
 [Outro]
-(Fade with acoustic guitar)
 ```
 
-### Step 4: Generate Complete Song
+### Step 4: Merge Into Complete Song
 
-Click **"Get Whole Song"** to compile all segments into one cohesive track.
+Open **`More Options (...)`** on your final extension and click **`Get Whole Song`** to compile everything into one cohesive **`Merge Song`** track.
 
 ## Tips for Seamless Extensions
 
 ### Maintaining Musical Continuity
 
-1. **Keep the same tempo** throughout extensions
-2. **Use consistent instrumentation** - don't introduce new elements suddenly
-3. **Match energy curves** - build naturally towards climaxes
-4. **Preserve vocal characteristics** - same voice style throughout
+1. **Keep the same tempo (BPM)** throughout extensions
+2. **Use consistent instrumentation** - avoid introducing jarring new elements mid-song
+3. **Match energy curves** - build naturally toward climaxes
+4. **Preserve vocal characteristics** - keep vocal phrasing consistent across segments
 
 ### Structural Planning
 
 Plan your full song before starting:
 
-```
+```text
 Song Structure Template:
 
 Intro (15-30 sec)
@@ -145,60 +140,53 @@ Bridge (30-45 sec)
 Final Chorus (45-60 sec)
 Outro (15-30 sec)
 
-Total: ~4-5 minutes
+Total: ~4-5 minutes (extendable up to 8 minutes max)
 ```
 
 ### Lyrical Coherence
 
 - Develop a consistent theme
-- Use recurring motifs
+- Use recurring hook motifs
 - Build narrative progression
-- Connect verses thematically
+- Connect verses smoothly
 
 ## Iterative Expansion Workflow
 
-For songs exceeding 10 minutes:
+For building longer songs up to 8 minutes:
 
 ```mermaid
 graph TD
-    A[Create Initial Segment] --> B[Review & Approve]
-    B --> C[Extend with New Content]
-    C --> D[Review Extended Version]
-    D --> E{Need More?}
-    E -->|Yes| C
-    E -->|No| F[Get Whole Song]
-    F --> G[Final Review]
+    A["Create Initial Segment"] --> B["Review & Approve"]
+    B --> C["Extend with New Content"]
+    C --> D["Review Extend Song"]
+    D --> E["More Options -> Get Whole Song"]
+    E --> F{"Extend Further? (Max 8m)"}
+    F -->|"Yes"| C
+    F -->|"No"| G["Final Merge Song"]
 ```
-
-Each iteration builds on the previous, allowing for:
-- Gradual development
-- Multiple verses and choruses
-- Complex song structures
-- Epic, extended compositions
 
 ## Credit Considerations
 
-- Extensions consume credits (costs may decrease with optimization)
-- Plan extensions efficiently to maximize value
-- Consider full structure before starting
-- Each "Get Whole Song" also uses credits
+- Check the credit cost displayed in the workspace before submitting extensions
+- Plan your song structure ahead of time to minimize retries
+- Audition both **`Extend Song`** takes and merge only the cleanest version
 
 ## Common Issues and Solutions
 
 ### Problem: Style Drift
 
-**Issue**: Extended sections sound different from original
-**Solution**: Copy exact style description; don't modify mid-song
+**Issue**: Extended sections sound noticeably different from the original
+**Solution**: Keep the auto-populated style prompt identical; avoid major style edits mid-song
 
 ### Problem: Awkward Transitions
 
-**Issue**: Extensions don't flow naturally
-**Solution**: Overlap content slightly; use transitional phrases in lyrics
+**Issue**: Extensions don't flow smoothly at the seam
+**Solution**: Adjust **Extension Start Point** to a clean phrase ending or breath point, and use cue tags like `[Pre-Chorus]` or `[Bridge]`
 
 ### Problem: Energy Inconsistency
 
 **Issue**: Song feels disjointed
-**Solution**: Plan energy curve in advance; use bridge sections for transitions
+**Solution**: Map out the energy curve beforehand and use bridge sections to transition smoothly
 
 ## Example: Full Song Timeline
 
@@ -210,17 +198,17 @@ Each iteration builds on the previous, allowing for:
 | 1:45 | Verse 2 | Medium | Story development |
 | 2:30 | Chorus | High | Repeat with variation |
 | 3:00 | Bridge | Building | Emotional peak |
-| 3:30 | Final Chorus | Highest | Key change, full energy |
-| 4:00 | Outro | Fading | Resolution |
+| 3:30 | Final Chorus | Highest | Full arrangement energy |
+| 4:00 | Outro | Fading | Clean resolution |
 
 ## Next Steps
 
 Master longer compositions with these resources:
 
-- **[Writing Effective Prompts](../tutorials/writing-prompts.md)** - Better prompts = better extensions
-- **[Song Structure Guide](../tutorials/advanced-techniques.md)** - Professional arrangement tips
-- **[Music Extension Feature](../features/music-extension.md)** - Detailed feature documentation
+- **[AI Music Generator](https://makebestmusic.com/)** - Explore MakeBestMusic's core music creation platform
+- **[AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)** - Draft structured lyrics for verses and bridges
+- **[Official Guide](https://makebestmusic.com/guide)** - Complete documentation on Extend Music, Meta Tags, and Style Prompts
 
 ---
 
-**Start building your epic!** [Create Music Now](https://makebestmusic.com/app/create-music-new)
+**Start building your track!** [Create Music Now](https://makebestmusic.com/app/create-music-new)
