@@ -1,10 +1,10 @@
 # Spoken Word & Narration in AI Music
 
-> Learn how to add speech and narration to your AI-generated songs on [MakeBestMusic](https://makebestmusic.com)
+> Learn how to add speech and narration to your AI songs on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-Sometimes you want spoken elements in your music—narration, recitation, or spoken-word poetry. [MakeBestMusic](https://makebestmusic.com/app/create-music-new) supports these techniques through special annotation tags.
+Sometimes you want spoken elements in your music—narration, recitation, or spoken-word poetry. [MakeBestMusic](https://makebestmusic.com/) supports these techniques in **Custom Mode** inside [Create Music](https://makebestmusic.com/app/create-music-new) through square-bracket annotation tags and parentheses.
 
 ## Annotation Tags for Speech
 
@@ -22,7 +22,7 @@ Use these tags to signal spoken delivery:
 ### Usage Examples
 
 **Opening Narration:**
-```
+```text
 [Narration]
 They say every story has a beginning.
 This one starts on a rainy Tuesday night.
@@ -33,7 +33,7 @@ Standing at the window watching drops fall down
 ```
 
 **Mid-Song Recitation:**
-```
+```text
 [Chorus]
 We're dancing through the night...
 
@@ -41,15 +41,15 @@ We're dancing through the night...
 And in that moment, everything changed.
 Nothing would ever be the same again.
 
-[Verse 3]
+[Verse 2]
 The morning sun revealed...
 ```
 
 ## Parentheses Technique
 
-Wrapping text in parentheses can prompt spoken delivery:
+Wrapping short lines in parentheses can cue spoken or whispered delivery:
 
-```
+```text
 (This is the story of an unforgettable night.)
 (Where dreams and reality collided.)
 
@@ -59,11 +59,11 @@ Under the stars we made our plans...
 
 ### Combined Approach
 
-For higher success rates, combine methods:
+For clearer separation between speech and singing, combine a bracketed tag with parentheses:
 
-```
+```text
 [Narration]
-(The year was 2024. The world was changing.)
+(The night was quiet. Everything was changing.)
 
 [Verse]
 We didn't know what was coming next...
@@ -73,25 +73,25 @@ We didn't know what was coming next...
 
 ### Keep It Natural
 
-Write as people speak:
+Write as people naturally speak:
 
 **Too Formal:**
-```
+```text
 [Narration]
 The protagonist subsequently commenced their journey.
 ```
 
 **Natural:**
-```
+```text
 [Narration]
 And just like that, I started walking.
 ```
 
 ### Rhythm Matters
 
-Even speech has rhythm. Count your syllables:
+Even speech has rhythm. Keep line lengths balanced:
 
-```
+```text
 [Spoken Paragraph]
 Every night (3) I wonder (3)
 What tomorrow brings (4)
@@ -101,13 +101,13 @@ Of all forgotten things (5)
 
 ### Emotional Direction
 
-Guide the delivery with context:
+Guide the delivery with colon cues inside brackets:
 
-```
-[Narration - whispered, intimate]
+```text
+[Narration: whispered, intimate]
 She told me a secret that night...
 
-[Narration - urgent, excited]
+[Narration: urgent, excited]
 Then suddenly, everything made sense!
 ```
 
@@ -117,7 +117,7 @@ Then suddenly, everything made sense!
 
 Create narrative-driven music:
 
-```
+```text
 [Narration]
 Chapter One: The Meeting
 
@@ -132,36 +132,36 @@ Little did I know, that moment would change everything.
 From that day on...
 ```
 
-### Spoken Intros/Outros
+### Spoken Intros & Outros
 
 Frame your song with speech:
 
-```
-[Intro - Spoken]
+```text
+[Intro: spoken]
 (Welcome to the show. Tonight, we're going to take a journey.)
 
 [Verse 1]
 The lights go down, the music starts to play...
 ```
 
-```
+```text
 [Final Chorus]
 ...forever and always
 
-[Outro - Spoken]
+[Outro: spoken]
 (Thank you for listening. Until next time.)
 ```
 
 ### Poetry Integration
 
-Blend spoken poetry with song:
+Blend spoken poetry with sung choruses:
 
-```
+```text
 [Spoken Paragraph]
 What is love but a whisper in the dark
 A flame that flickers, leaves its mark
 
-[Sung - Verse]
+[Verse 1: sung]
 Love is everything I see in your eyes
 The truth behind the pretty lies
 ```
@@ -170,70 +170,60 @@ The truth behind the pretty lies
 
 Create impact through contrast:
 
-```
-[Verse - building intensity]
+```text
+[Verse: building intensity]
 Running faster, can't slow down
 Heart is racing, losing ground
 
-[Spoken - sudden stop]
+[Spoken: sudden stop]
 (Then silence.)
 
-[Chorus - explosive]
+[Chorus: explosive]
 WE RISE AGAIN!
 ```
 
 ## Tips for Success
 
-### Experimentation Required
+### Experimentation Helps
 
-The documentation notes: "It may take a few tries to get the AI to correctly interpret these cues."
+Because AI vocal interpretation varies by genre and tempo, it may take a couple of tries to get spoken cues exactly right.
 
 **Strategy:**
-1. Try different tag combinations
-2. Adjust placement
-3. Modify surrounding lyrics
-4. Regenerate multiple times
+1. Pair `[Narration]` or `[Spoken]` tags with parentheses
+2. Keep spoken lines concise
+3. Separate spoken sections cleanly from sung verses
+4. Iterate or adjust `Styles (Optional)` if needed
 
 ### Clear Boundaries
 
-Make spoken sections distinct:
+Make spoken sections distinct from sung lyrics:
 
 **Unclear:**
-```
+```text
 The story begins and we're dancing in the moonlight
 ```
 
 **Clear:**
-```
+```text
 [Narration]
-The story begins.
+(The story begins.)
 
 [Verse]
 We're dancing in the moonlight
 ```
 
-### Context Clues
-
-Help the AI understand intent:
-
-```
-[Spoken word poetry - rhythmic, intense]
-Time is ticking, clock is clicking
-Heart is beating, mind is seeking
-```
-
-### Transition Smoothly
+### Smooth Transitions
 
 Connect spoken and sung elements:
 
-```
-[Narration - building]
-The moment was finally here...
+```text
+[Narration: building]
+(The moment was finally here...)
 
-[Pre-Chorus - emerging from speech]
+[Pre-Chorus: emerging into melody]
 And I knew what I had to do
 
-[Chorus - full singing]
+[Chorus: full singing]
 I took the leap of faith!
 ```
 
@@ -242,71 +232,66 @@ I took the leap of faith!
 ### Problem: AI Sings Instead of Speaks
 
 **Solutions:**
-- Use multiple tags together
-- Add parentheses around text
-- Keep spoken sections short
-- Separate from sung lyrics clearly
+- Combine `[Narration]` or `[Spoken]` with `(parentheses)`
+- Keep spoken lines short and conversational
+- Add an `[Interlude]` or `[Break]` before the spoken line
 
 ### Problem: Unnatural Speech
 
 **Solutions:**
 - Write conversationally
-- Read aloud before generating
-- Use natural punctuation
-- Avoid complex vocabulary
+- Read aloud before creating your track
+- Use natural punctuation (commas and periods)
+- Avoid overly dense vocabulary
 
 ### Problem: Timing Issues
 
 **Solutions:**
-- Control section length
+- Keep spoken passages brief
 - Use clear tag boundaries
-- Add instrumental breaks between transitions
+- Separate transitions with `[Build-up]` or `[Break]`
 
 ## Genre-Specific Applications
 
-### Hip-Hop/Rap
+### Hip-Hop / Rap
 
-```
-[Spoken Intro]
-Yeah, check it out, let me tell you something...
+```text
+[Intro: spoken]
+(Yeah, check it out, let me tell you something...)
 
-[Verse - rapping]
+[Verse 1: rhythmic flow]
 Coming through with the flow so clean
 Representing every single dream
 ```
 
-### Electronic/EDM
+### Electronic / EDM
 
-```
-[Vocal Sample - spoken]
+```text
+[Vocal Sample: spoken]
 (Are you ready for this?)
 
-[Build]
-(Building instrumental)
+[Build-up]
 
 [Drop]
-(Heavy bass drop)
 ```
 
-### Rock/Alternative
+### Rock / Alternative
 
-```
-[Spoken - aggressive]
-They told us we couldn't do it.
-They said we'd never make it.
+```text
+[Spoken: intense]
+(They told us we couldn't do it. They said we'd never make it.)
 
-[Verse - powerful]
+[Verse 1: powerful]
 But here we are, standing tall!
 ```
 
-### Folk/Acoustic
+### Folk / Acoustic
 
-```
-[Narration - warm, nostalgic]
-My grandmother used to tell me stories
-About the old days, before the city grew...
+```text
+[Narration: warm, nostalgic]
+(My grandmother used to tell me stories about the old days, before the city grew...)
 
-[Verse - gentle]
+[Verse 1: gentle acoustic]
 She'd sit by the fire, eyes aglow
 ```
 
@@ -318,10 +303,14 @@ She'd sit by the fire, eyes aglow
 | Recited words | `[Recitation]` | Poems, quotes |
 | Casual speech | `[Spoken Paragraph]` | Dialogue |
 | Speech-singing | `[Sprechgesang]` | Artistic delivery |
-| Simple speech | `(Parentheses)` | Short phrases |
+| Simple speech | `(Parentheses)` | Short spoken lines |
+
+## Related Resources
+
+- **[Meta Tags Guide](../resources/meta-tags.md)** - Complete reference for structure and vocal tags
+- **[AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)** - Draft structured lyrics and spoken intros
+- **[Official Guide](https://makebestmusic.com/guide)** - Full MakeBestMusic documentation
 
 ---
 
-**Ready to add narration?** [Create Music Now](https://makebestmusic.com/app/create-music-new)
-
-Learn more: [Official Spoken Word Guide](https://makebestmusic.com/docs/how-to/how-to-make-makebestmusic-ai-sing-with-spoken-word)
+**Ready to add narration?** [Open Create Music](https://makebestmusic.com/app/create-music-new)
