@@ -1,224 +1,170 @@
 # Fixing Lyric Errors
 
-> Learn how to correct mistakes in AI-generated lyrics on [MakeBestMusic](https://makebestmusic.com)
+> Learn how to fix typos, mispronounced words, or weak lines in your songs on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-AI generation isn't perfect—sometimes lyrics contain typos, unclear words, or sections you want to change. While you can't directly edit existing songs, MakeBestMusic provides a workaround using the [Extend feature](https://makebestmusic.com/app/create-music-new).
+Even with clear prompts, AI vocals can occasionally mispronounce a word, skip a syllable, or sing a typo. On [MakeBestMusic](https://makebestmusic.com/), you do not need to throw away a great melody—you can fix lyric mistakes using **Chorus Regeneration**, **Reference (Lyric Adaptation)**, or **Extend + Get Whole Song** inside [Create Music](https://makebestmusic.com/app/create-music-new).
 
-## Understanding the Challenge
+## Three Ways to Fix Lyric Errors
 
-### Why Direct Editing Isn't Possible
+1. **Section-Specific Chorus Regeneration** *(Best for chorus mistakes)*: Re-roll only the chorus section while keeping your verse melody and groove intact.
+2. **Reference Mode (`Lyric Adaptation`)** *(Best for rewriting verses while keeping the melody)*: Select your track in **Custom Mode -> Reference**, edit the lyrics, and keep the original vocal melody (keep `Style Influence` and `Audio Influence` below 90%).
+3. **Extend + Get Whole Song** *(Best for fixing a specific timestamp onward)*: Regenerate from just before the mistake and merge the clean beginning with the corrected ending.
 
-Generated songs have synchronized lyrics and music. Changing text would:
-- Alter the rhythm and timing
-- Misalign vocals with instrumentals
-- Break the musical coherence
-
-### The Solution: Extend & Regenerate
-
-Use the Extend feature to regenerate sections with corrected lyrics while maintaining the song's musical style.
-
-## Step-by-Step Fix Process
+## Step-by-Step Fix Process (Extend + Get Whole Song)
 
 ### Step 1: Identify the Error
 
 Listen carefully and note:
-- **What** needs fixing (typo, wrong word, unclear phrase)
-- **When** it occurs (timestamp in the song)
-- **Context** (surrounding lyrics)
+- **What** needs fixing (typo, wrong word, garbled syllable)
+- **When** it occurs (exact timestamp)
+- **Context** (a clean pause or breath point just before the mistake)
 
-### Step 2: Access the Extend Feature
+### Step 2: Open Extend in Create Music
 
-1. Navigate to your song in [Create Music](https://makebestmusic.com/app/create-music-new)
+1. Locate your track in your [Create Music](https://makebestmusic.com/app/create-music-new) library
 2. Click the **Extend** button
 
 ### Step 3: Copy and Correct Lyrics
 
-Extract lyrics from the error point onward and make corrections:
+Paste the lyrics from the **Extension Start Point** onward and fix the mistake:
 
-**Original (with error):**
-```
+**Original (with typo):**
+```text
 [Chorus]
 We're dancing in the moom light
 Under stars so bright
 ```
 
 **Corrected:**
-```
+```text
 [Chorus]
 We're dancing in the moonlight
 Under stars so bright
 ```
 
-### Step 4: Configure Settings
+### Step 4: Configure Extend Settings
 
 | Setting | Action |
 |---------|--------|
-| **Style of Music** | Keep unchanged from original |
-| **Extend from** | Set to timestamp just before the error |
-| **New Lyrics** | Paste your corrected lyrics |
+| **Styles (Optional)** | Keep the auto-populated original style prompt unchanged |
+| **Extension Start Point** | Set to a clean pause just before the error |
+| **New Lyrics** | Paste your corrected lyrics from that point onward |
 
-### Step 5: Generate Extension
+### Step 5: Create Extension
 
-Create the extended portion with corrected lyrics. The AI will generate new audio matching your corrections.
+Click **Create** to generate two **`Extend Song`** variations with your corrected lyrics, then audition both and pick the smoothest match.
 
-### Step 6: Merge with "Get Whole Song"
+### Step 6: Merge With `Get Whole Song`
 
-Use the "Get Whole Song" feature to:
-- Combine the original good section
-- With your corrected extended portion
-- Into one complete, fixed track
+Open **`More Options (...)`** on your chosen **`Extend Song`** segment and click **`Get Whole Song`**. MakeBestMusic merges the clean opening with your corrected extension into one **`Merge Song`** track.
 
 ## Example Workflow
 
 ### Before Fix
 
-```
+```text
 Song Timeline:
 0:00 -------- 1:30 -------- 2:15 -------- 3:00
-[Good]        [Error]       [Good]        [End]
-              ↑
+[Clean]       [Error]       [Clean]       [End]
+              ^
               Typo at 1:30
 ```
 
 ### Fix Process
 
-1. **Keep**: 0:00 - 1:28 (just before error)
-2. **Extend from**: 1:28
-3. **New lyrics**: Corrected version from 1:28 onward
-4. **Generate**: New ending with corrections
-5. **Merge**: Get Whole Song
+1. **Keep**: `0:00 – 1:28` (stop right before the error)
+2. **Extension Start Point**: `1:28`
+3. **New Lyrics**: Corrected lines from `1:28` onward
+4. **Create**: Audition the two **`Extend Song`** variations
+5. **Merge**: **`More Options (...)`** -> **`Get Whole Song`**
 
 ### After Fix
 
-```
+```text
 Song Timeline:
-0:00 -------- 1:28 -------- 3:00
-[Original]    [Regenerated with fix]
-              [No error]
+0:00 -------- 1:28 ------------------------ 3:00
+[Original]    [Corrected Extend Song] -> [Merge Song]
 ```
 
 ## Common Fix Scenarios
 
 ### Typo Correction
 
-**Problem:** "moonligt" instead of "moonlight"
+**Problem:** `"moonligt"` instead of `"moonlight"`  
+**Fix:** Fix the spelling in the lyrics, extend from just before the line (or use Reference Lyric Adaptation), and merge.
 
-**Fix:** Copy lyrics from error point, correct spelling, extend from that timestamp.
+### Wrong Word or Skipped Syllable
 
-### Wrong Word
+**Problem:** Vocalist slurs or skips a word  
+**Fix:** Simplify dense syllables, add line breaks for breathing room, or spell out phonetic spacing cleanly.
 
-**Problem:** AI interpreted "love" as "live"
+### Chorus Hook Needs Rewriting
 
-**Fix:** Extend with explicit correct word in lyrics.
-
-### Unclear Pronunciation
-
-**Problem:** Lyrics are muddy or garbled
-
-**Fix:**
-- Simplify the syllables
-- Add spacing in lyrics
-- Use clearer words with similar meaning
-
-### Missing Words
-
-**Problem:** AI skipped or dropped words
-
-**Fix:** Extend with emphasized words, possibly restructured for clarity.
+**Problem:** Verses sound great, but a chorus line is off  
+**Fix:** Use **Chorus Regeneration** or **Reference** mode rather than rebuilding the whole song.
 
 ## Tips for Successful Fixes
 
 ### Preserve Style Consistency
 
-Always use the exact same style description:
+Keep your `Styles (Optional)` prompt identical:
 
-```
-Original: "Upbeat indie pop, acoustic guitar, female vocals, 118 BPM"
-Extension: "Upbeat indie pop, acoustic guitar, female vocals, 118 BPM"
-```
-
-### Choose Clean Extend Points
-
-Select timestamps where:
-- There's a natural breath or pause
-- Between phrases, not mid-word
-- At musical transitions if possible
-
-### Match Energy Levels
-
-If fixing a chorus, ensure your corrected lyrics match the energy:
-
-```
-✗ Extending high-energy chorus with low-energy words
-✓ Maintaining or building on the original energy
+```text
+Original: Upbeat indie pop, acoustic guitar, female vocal, 118 BPM
+Extension: Upbeat indie pop, acoustic guitar, female vocal, 118 BPM
 ```
 
-### Test Multiple Generations
+### Choose Clean Extension Start Points
 
-Generate a few versions and pick the best:
-- Each generation varies slightly
-- Some will match the original better
-- Choose the most seamless option
+Pick timestamps where:
+- There is a natural breath or pause
+- A phrase or section ends (never mid-word)
+- A chord resolves cleanly
 
 ## Prevention Tips
 
-### Before Generating
+### Before Creating
 
-Review lyrics for:
-- Spelling errors
-- Clear syllable patterns
-- Easy-to-pronounce words
-- Logical flow
-
-### During Writing
-
-Use MakeBestMusic's spell-check features:
-- Platform checks for obvious typos
-- Review suggestions before generating
+Review your draft in **Custom Mode** or [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio) for:
+- Spelling accuracy
+- Natural syllable counts
+- Easy-to-pronounce phrasing
 
 ### Word Choice Matters
 
-Some words generate clearer than others:
+| May Sound Unclear | Clearer Alternative |
+|-------------------|---------------------|
+| Dense technical jargon | Simple everyday words |
+| Unusual proper names | Phonetic or familiar words |
+| Tongue-twister clusters | Spaced, open-vowel phrases |
 
-| May Be Unclear | Clearer Alternative |
-|----------------|---------------------|
-| Technical jargon | Simple words |
-| Unusual names | Common names |
-| Complex phrases | Direct statements |
-| Rapid syllables | Spaced syllables |
+## When to Start Fresh
 
-## When to Regenerate Entirely
-
-Sometimes it's easier to start fresh:
-
-- Multiple errors throughout
-- Style doesn't match expectations
-- Overall quality issues
-- Better creative direction emerged
+Starting a new track is usually faster when:
+- Multiple errors appear across every section
+- The overall genre or tempo missed the mark
+- You want a completely different vocal persona
 
 ## Quick Fix Checklist
 
-- [ ] Identify exact error and timestamp
-- [ ] Copy lyrics from error point onward
-- [ ] Make corrections
-- [ ] Match original style description exactly
-- [ ] Set extend point before error
-- [ ] Generate extension
-- [ ] Review new section
-- [ ] Get Whole Song to merge
-- [ ] Final quality check
+- [ ] Note exact error and timestamp
+- [ ] Decide between Chorus Regeneration, Reference, or Extend
+- [ ] Fix spelling or simplify dense syllables
+- [ ] Keep `Styles (Optional)` identical to the original
+- [ ] Set **Extension Start Point** at a clean pause before the error
+- [ ] Audition **`Extend Song`** takes and merge via **`Get Whole Song`**
 
 ## Related Resources
 
 | Topic | Link |
 |-------|------|
-| Extend Feature | [Music Extension](../features/music-extension.md) |
-| Writing Lyrics | [Lyrics Generator](../features/lyrics-generator.md) |
-| Create Music | [MakeBestMusic](https://makebestmusic.com/app/create-music-new) |
-| Official Guide | [Modify Lyrics Docs](https://makebestmusic.com/docs/how-to/how-to-modify-generated-song-lyrics) |
+| AI Music Generator | [MakeBestMusic Home](https://makebestmusic.com/) |
+| Writing Lyrics | [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio) |
+| Create Music | [Open Workspace](https://makebestmusic.com/app/create-music-new) |
+| Official Guide | [makebestmusic.com/guide](https://makebestmusic.com/guide) |
 
 ---
 
-**Need to fix something?** [Open Your Song](https://makebestmusic.com/app/create-music-new)
+**Need to fix a track?** [Open Create Music](https://makebestmusic.com/app/create-music-new)
