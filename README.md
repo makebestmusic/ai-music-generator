@@ -1,7 +1,7 @@
 # AI Music Generator Wiki
 
 <p align="center">
-  <a href="https://makebestmusic.com">
+  <a href="https://makebestmusic.com/">
     <img src="https://makebestmusic.com/icon-128.png" alt="MakeBestMusic Logo" width="128" height="128">
   </a>
 </p>
@@ -10,7 +10,7 @@
   <strong>AI-Powered Music Generation &amp; Audio Production Platform</strong>
 </p>
 
-> A comprehensive guide to AI-powered music generation and the [MakeBestMusic](https://makebestmusic.com) platform
+> A comprehensive guide to AI-powered music generation and the [MakeBestMusic](https://makebestmusic.com/) platform
 
 ## What is AI Music Generation?
 
@@ -22,13 +22,13 @@ AI music generation uses machine learning algorithms to compose, arrange, and pr
 
 ## About MakeBestMusic
 
-[MakeBestMusic](https://makebestmusic.com) is an all-in-one AI music generation platform that transforms text descriptions, lyrics, and audio references into complete tracks. Whether you are a content creator, musician, or producer, MakeBestMusic lets you compose songs, create music videos, translate vocals across languages, and split stems in one browser workspace.
+[MakeBestMusic](https://makebestmusic.com/) is an all-in-one AI music generation platform that transforms text descriptions, lyrics, and audio references into complete tracks. Whether you are a content creator, musician, or producer, MakeBestMusic lets you compose songs, create music videos, translate vocals across languages, and split stems in one browser workspace.
 
 ### Key Features
 
 | Feature | Description | Link |
 |---------|-------------|------|
-| **AI Music Generator** | Create complete songs with vocals or instrumentals from text prompts | [Try Now](https://makebestmusic.com/) |
+| **[AI Music Generator](https://makebestmusic.com/)** | Create complete songs with vocals or instrumentals from text prompts | [Create Music](https://makebestmusic.com/app/create-music-new) |
 | **AI Lyrics Studio** | Draft structured verses, hooks, and genre-ready lyrics | [Create Lyrics](https://makebestmusic.com/app/ai-lyrics-studio) |
 | **AI Voice Cover** | Swap vocals or clone your singing voice to cover any track | [Try AI Cover](https://makebestmusic.com/app/ai-cover) |
 | **AI Song Translator** | Translate and re-sing tracks across 62 languages while keeping rhythm | [Translate Track](https://makebestmusic.com/app/translate-track) |
@@ -40,20 +40,48 @@ AI music generation uses machine learning algorithms to compose, arrange, and pr
 
 ## Documentation
 
-All official guides are maintained in the [MakeBestMusic Official Guide](https://makebestmusic.com/guide):
+For official product documentation, visit the [MakeBestMusic Official Guide](https://makebestmusic.com/guide), or browse the tutorials and references in this repository:
 
-- **Getting Started**: Platform introduction, Simple Mode vs. Custom Mode, and Instrumental generation
-- **Song Extension & Arrangement**: Extend tracks up to 8 minutes and merge segments with `Get Whole Song`
-- **Persona & Reference**: Save custom vocal personas and adapt existing melodies, styles, or hummed audio
-- **AI Music Video**: Pro Mode (Story & Lip Sync) and Lite Mode workflows
-- **AI Voice Cover & Split Music**: Vocal timbre swapping, voice cloning fidelity, and 5-stem / 12-stem separation
-- **Meta Tags & Prompt Engineering**: Structural tags (`[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Outro]`), vocal tags, and genre references
+### Getting Started
+
+- [Introduction to MakeBestMusic](./docs/getting-started/introduction.md) - Platform overview and first steps
+- [Create Your First Song](./docs/getting-started/create-first-song.md) - Step-by-step tutorial
+- [Creating Longer Songs](./docs/getting-started/creating-longer-songs.md) - Extend tracks up to 8 minutes
+- [Share & Earn Credits](./docs/getting-started/share-and-earn.md) - Referral and community rewards guide
+
+### Features Guide
+
+- [AI Music Generator](./docs/features/ai-music-generator.md) - Complete guide to music creation
+- [Voice Cover System](./docs/features/voice-cover.md) - Clone your voice and create AI covers
+- [Lyrics Generator](./docs/features/lyrics-generator.md) - AI-powered lyric writing
+- [Music Extension](./docs/features/music-extension.md) - Extend and merge full compositions
+
+### Tutorials
+
+- [Writing Effective Prompts](./docs/tutorials/writing-prompts.md) - Master `Styles (Optional)` prompting
+- [Spoken Word & Narration](./docs/tutorials/spoken-word.md) - Add speech and narration to your music
+- [Fixing Lyric Errors](./docs/tutorials/fixing-lyrics.md) - Correct lyrics with Chorus Regeneration, Reference, or Extend
+- [Advanced Techniques](./docs/tutorials/advanced-techniques.md) - Pro workflows with Persona and stems
+
+### Prompt Engineering
+
+- [Prompt Structure Guide](./docs/prompts/structure-guide.md) - Official universal prompt formula
+- [Genre & Style Prompts](./docs/prompts/genre-styles.md) - Comma-separated prompts for every genre
+- [Mood & Atmosphere](./docs/prompts/mood-atmosphere.md) - Set the emotional tone
+- [Prompt Templates](./docs/prompts/templates.md) - Ready-to-use prompt templates
+
+### Resources
+
+- [Music Genres Reference](./docs/resources/genres.md) - Complete list of supported genres
+- [Meta Tags Guide](./docs/resources/meta-tags.md) - Square-bracket tags for song structure
+- [FAQ](./docs/resources/faq.md) - Frequently asked questions
+- [Glossary](./docs/resources/glossary.md) - AI music terminology
 
 ## Quick Start
 
 ### 1. Access the Platform
 
-Visit [MakeBestMusic](https://makebestmusic.com) and sign up to receive free starter credits for online creation and preview.
+Visit [MakeBestMusic](https://makebestmusic.com/) and sign up to receive free starter credits for online creation and preview.
 
 ### 2. Choose Your Mode
 
@@ -79,7 +107,7 @@ We're chasing golden skies tonight...
 
 ### 4. Create & Refine
 
-Click **Create** to preview your track. You can regenerate specific sections (such as the chorus), extend the duration, or separate stems for further DAW editing.
+Click **Create** to preview your track. You can regenerate specific sections (such as the chorus), extend the duration up to 8 minutes, or separate stems for further DAW editing.
 
 ## How AI Music Creation Works
 
@@ -121,11 +149,7 @@ graph LR
 
 ## Contributing
 
-This wiki is a community resource. Feel free to:
-
-- Report issues or suggest documentation improvements
-- Share tested prompt templates and meta-tag tips
-- Contribute tutorials and workflow guides
+This wiki is a community resource. See [CONTRIBUTING.md](./CONTRIBUTING.md) to report issues, share tested prompt templates, or contribute guides.
 
 ## License
 
