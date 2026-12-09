@@ -1,118 +1,125 @@
-# Voice Cover System
+# AI Voice Cover System
 
-> Create personalized song covers using your own voice on [MakeBestMusic](https://makebestmusic.com)
+> Create personalized song covers using your own voice or curated vocal models on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-The [Voice Cover System](https://makebestmusic.com/docs/getting-started/use-your-own-voice-to-cover-any-song) lets you train custom voice models and apply them to any song. Transform AI-generated music with your unique vocal identity.
+The [AI Voice Cover](https://makebestmusic.com/app/ai-cover) tool on [MakeBestMusic](https://makebestmusic.com/) lets you swap the lead vocals on any track using a custom cloned voice or a voice from the Public Voice Library, while preserving the original melody, emotion, and rhythm.
 
-## How Voice Cover Works
+## How AI Voice Cover Works
 
 ### The Technology
 
-MakeBestMusic uses advanced voice synthesis to:
+MakeBestMusic uses AI vocal swap and cloning technology to:
 
-1. **Analyze** your voice recordings
-2. **Extract** unique vocal characteristics
-3. **Create** a personalized voice model
-4. **Apply** your voice to any musical content
+1. **Analyze** your clean vocal recordings
+2. **Extract** your unique vocal timbre and phrasing characteristics
+3. **Clone** a personalized voice model with selectable fidelity
+4. **Swap** vocals onto any uploaded track or library song with optional key shifting
 
 ### Process Overview
 
+```text
+Record or Upload Voice -> Clone Voice Model -> Select Song & Key Shift -> Click Cover
 ```
-Record Voice → Train Model → Select Song → Generate Cover
-```
 
-## Creating Your Voice Model
+## Cloning Your Own Voice Model
 
-### Step 1: Access Convert Music
+### Step 1: Open Voice Cloning
 
-Navigate to the [Convert Music](https://makebestmusic.com/app/create-music-new) page and select "Your Voices" to begin.
+Navigate to [AI Voice Cover](https://makebestmusic.com/app/ai-cover) and click **`Clone My Voice`** to open the voice cloning setup page.
 
-### Step 2: Prepare Your Recording
+### Step 2: Configure Voice Model Details
 
-You have three input methods:
+- **Upload Voice Image**: Add a cover image to identify your voice model
+- **Set Name**: Assign a clear name (for example, `My Singing Voice`)
+- **Select Gender**: Choose the matching vocal gender
+
+### Step 3: Choose Cloning Fidelity
+
+Select the fidelity tier that fits your source audio and quality needs:
+
+| Tier | Best For | Audio Refinement |
+|------|----------|------------------|
+| **Basic / Standard** | Quick setup with fewer source recordings | Standard vocal matching |
+| **High-Fidelity / Premium** | Maximum similarity and studio clarity | Automatic auto-tune removal and noise reduction |
+
+### Step 4: Provide Your Voice Sample
+
+You have two input methods:
 
 | Method | Best For | Notes |
 |--------|----------|-------|
-| **File Upload** | Pre-recorded audio | Use high-quality files |
-| **Live Recording** | Fresh captures | Ensure quiet environment |
-| **YouTube URL** | Existing content | Must be your voice |
+| **Direct Recording** | Fresh captures | Record a clear, unaccompanied (a cappella) singing clip |
+| **Local Upload** | Pre-recorded audio | Upload a clean, dry vocal file from your computer or phone |
 
-### Step 3: Audio Requirements
+### Step 5: Submit Cloning Task
 
-For optimal results, your recording should be:
+Select your uploaded or recorded training audio and click **`Clone Now`**. Once processing finishes, your custom voice model is ready for use across your cover projects.
 
-- **Solo human voice** - No background music
-- **No echo** - Record in acoustically treated space
-- **No distortion** - Proper microphone levels
-- **No plosive sounds** - Use pop filter
-- **Length: 10+ minutes** - More data = better model
+## Creating an AI Cover Song
 
-### Step 4: Noise Reduction
+### Step 1: Select the Audio to Cover
 
-MakeBestMusic includes noise reduction tools:
+On [AI Voice Cover](https://makebestmusic.com/app/ai-cover), choose a track from your local device or pick an existing song from your **Create Music** library.
 
-- Adjust the slider to remove background noise
-- Preview before finalizing
-- Balance clarity with naturalness
+**Audio Requirements:**
+- **Format**: MP3 or WAV
+- **Length**: Under 7 minutes
+- **File Size**: Under 50MB
 
-### Step 5: Train Your Model
+### Step 2: Select a Voice Model
 
-1. Assign a descriptive title (e.g., "My Singing Voice")
-2. Select voice gender
-3. Choose privacy settings
-4. Click "Train" to create your model
+Choose your newly cloned voice model or pick a vocal style from the **Public Voice Library**.
 
-Training time varies based on audio length and server load.
+### Step 3: Set Key Shifting
 
-## Using Your Voice Model
+Optimize vocal range by choosing one of four key-shifting modes:
 
-### Apply to Songs
+- **No Key Conversion**: Keeps the original song key unchanged
+- **High Pitch**: Shifts performance into the model's upper vocal range
+- **Mellow / Soothing**: Shifts performance into a warmer mid-low range
+- **Natural**: Places the vocal in the model's natural mid-range
 
-Once trained, your voice model appears in "Your Voices":
+### Step 4: Click Cover
 
-1. Go to [Create Music](https://makebestmusic.com/app/create-music-new)
-2. Create or select a song
-3. Choose your trained voice model
-4. Generate the cover
+Click **`Cover`** to submit your task. Within a few minutes, your vocal-swapped track will be ready to preview.
 
-### Best Use Cases
+## Best Use Cases
 
 | Use Case | Description |
 |----------|-------------|
-| **Original Songs** | Sing your AI compositions |
-| **Style Experiments** | Try genres you can't sing naturally |
-| **Demos** | Preview how songs sound with your voice |
-| **Collaborations** | Combine AI music with personal touch |
+| **Original Songs** | Hear your own voice sing tracks created in Create Music |
+| **Style Experiments** | Test genres or vocal ranges outside your usual comfort zone |
+| **Songwriting Demos** | Preview how a melody sounds with your vocal tone before studio recording |
+| **Vocal Covers** | Re-voice existing instrumentals or licensed tracks cleanly |
 
-## Recording Tips for Better Models
+## Recording Tips for Better Voice Models
 
 ### Environment Setup
 
-```
-✓ Quiet room with minimal echo
-✓ Consistent distance from microphone
-✓ Stable recording levels
-✓ No interruptions or background noise
+```text
+✓ Quiet room with minimal echo or reverb
+✓ Consistent distance from the microphone
+✓ Clean, dry, unaccompanied (a cappella) vocals
+✓ No background music or overlapping speakers
 ```
 
 ### Vocal Performance
 
-```
-✓ Sing naturally - don't force or strain
-✓ Include various pitches and dynamics
-✓ Cover different vowel sounds
-✓ Maintain consistent volume
+```text
+✓ Sing naturally without forcing or straining
+✓ Include varied pitches, vowels, and dynamics
+✓ Maintain steady recording volume without clipping
 ```
 
 ### Technical Settings
 
-```
+```text
+✓ Format: WAV or high-quality MP3
 ✓ Sample rate: 44.1kHz or higher
 ✓ Bit depth: 16-bit or higher
-✓ Format: WAV or high-quality MP3
-✓ Mono recording (stereo also works)
+✓ Mono or clean stereo vocal track
 ```
 
 ## Quality Factors
@@ -121,113 +128,59 @@ Once trained, your voice model appears in "Your Voices":
 
 | Factor | Impact |
 |--------|--------|
-| **Recording length** | More minutes = better learning |
-| **Audio clarity** | Clean recordings train better |
-| **Vocal variety** | Different notes and styles help |
-| **Consistent quality** | Uniform recording conditions |
+| **Audio clarity** | Clean, noise-free a cappella vocals clone more accurately |
+| **Vocal variety** | Including high, mid, and soft passages improves range |
+| **Cloning fidelity** | High-Fidelity and Premium tiers remove noise and auto-tune artifacts |
+| **Consistent mic distance** | Uniform tone helps the model stay natural across verses |
 
 ### What Reduces Quality
 
-- Background noise or music
-- Poor microphone quality
-- Inconsistent recording levels
-- Echo or room reverb
-- Multiple speakers in recording
-
-## Advanced Techniques
-
-### Optimizing for Specific Genres
-
-**For Pop/Contemporary:**
-```
-Record upbeat, energetic passages
-Include belt notes and softer moments
-Capture both verse and chorus styles
-```
-
-**For Ballads/Emotional:**
-```
-Focus on dynamics and expression
-Include breathy, intimate passages
-Capture emotional crescendos
-```
-
-**For Rock/Powerful:**
-```
-Include powerful, projected vocals
-Record with some grit if natural
-Capture sustained notes
-```
-
-### Multiple Voice Models
-
-Create different models for different purposes:
-
-- "Soft Voice" - Intimate, breathy recordings
-- "Power Voice" - Belt notes, strong projection
-- "Character Voice" - Unique stylistic choices
+- Background music, reverb, or room echo in the voice sample
+- Multiple speakers in the same recording
+- Heavy distortion, clipping, or plosive mic pops
 
 ## Troubleshooting
 
-### Model Sounds Robotic
+### Model Sounds Robotic or Processed
 
-**Cause:** Insufficient training data or poor recording quality
-
-**Solution:**
-- Add more recording time (aim for 15+ minutes)
-- Re-record in better acoustic environment
-- Ensure consistent microphone distance
-
-### Voice Doesn't Match
-
-**Cause:** Training data doesn't represent your singing range
+**Cause:** Heavy background noise, reverb, or auto-tune in the source sample
 
 **Solution:**
-- Include more varied pitches in recordings
-- Sing in the range you want to generate
-- Record both loud and soft passages
+- Switch to **High-Fidelity** or **Premium** cloning fidelity
+- Re-record dry a cappella vocals in a quieter space
+- Keep a consistent distance from the microphone
 
-### Audio Artifacts
+### Voice Range Doesn't Match the Song
 
-**Cause:** Noise in original recording
+**Cause:** Key mismatch between the original song and your voice model
 
 **Solution:**
-- Use noise reduction more aggressively
-- Re-record in quieter environment
-- Use better microphone/interface
+- Adjust **Key Shifting** (`High Pitch`, `Mellow / Soothing`, or `Natural`)
+- Include varied pitches in your training sample
 
 ## Privacy & Ownership
 
-### Privacy Settings
-
-Control who can access your voice model:
-
-- **Private**: Only you can use it
-- **Shared**: Allow specific users
-- **Public**: Community access
-
-### Content Ownership
-
-- You own your voice recordings
-- Models trained from your voice are yours
-- Generated content follows platform terms
+- Use only your own voice recordings or audio you have permission to clone
+- Uploaded audio and cloned models are subject to MakeBestMusic's platform terms
 
 ## Integration with Platform
 
-Voice Cover works with:
+AI Voice Cover works alongside MakeBestMusic's other studio tools:
 
-- **[AI Music Generator](./ai-music-generator.md)** - Apply voice to new songs
-- **[Music Extension](./music-extension.md)** - Maintain voice across extensions
-- **Existing Library** - Cover your previous creations
+- **[AI Music Generator](https://makebestmusic.com/)** - Create original songs from text prompts
+- **[Create Music](https://makebestmusic.com/app/create-music-new)** - Compose tracks, use `Persona` for original singing, or extend songs up to 8 minutes
+- **[AI Song Translator](https://makebestmusic.com/app/translate-track)** - Translate songs across 62 languages while preserving rhythm
+- **[AI Stem Splitter](https://makebestmusic.com/app/split-music)** - Separate vocals and instrumentals before or after covering
 
 ## Quick Reference
 
 | Action | Link |
 |--------|------|
-| Convert Music | [Start Here](https://makebestmusic.com/app/create-music-new) |
-| Create Music | [Generate Songs](https://makebestmusic.com/app/create-music-new) |
-| Learn More | [Voice Cover Docs](https://makebestmusic.com/docs/getting-started/use-your-own-voice-to-cover-any-song) |
+| AI Voice Cover & Cloning | [Open AI Cover](https://makebestmusic.com/app/ai-cover) |
+| Create Original Songs | [Open Create Music](https://makebestmusic.com/app/create-music-new) |
+| AI Music Generator | [MakeBestMusic Home](https://makebestmusic.com/) |
+| Learn More | [Official Guide](https://makebestmusic.com/guide) |
 
 ---
 
-**Ready to hear your voice?** [Create Your Voice Model](https://makebestmusic.com/app/create-music-new)
+**Ready to hear your voice?** [Try AI Voice Cover](https://makebestmusic.com/app/ai-cover)
