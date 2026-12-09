@@ -1,132 +1,120 @@
 # Share Songs & Earn Credits
 
-> Learn how to share your creations and earn rewards on [MakeBestMusic](https://makebestmusic.com)
+> Learn how to share your creations and earn rewards on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-MakeBestMusic offers a referral program that rewards both you and your friends. Share your musical creations and earn credits when friends join the platform.
+[MakeBestMusic](https://makebestmusic.com/) offers referral and community sharing ways to earn rewards. You can share your tracks with friends via referral links or publish them to the [Community Gallery](https://makebestmusic.com/app/community) to earn rewards as your music reaches more listeners.
 
 ## How It Works
 
-### The Reward System
+### Two Ways to Earn
 
-| Action | Your Reward | Friend's Reward |
-|--------|-------------|-----------------|
-| Friend subscribes via your link | **100 credits** | **100 credits** |
+| Method | How It Works | Reward Type |
+|--------|--------------|-------------|
+| **Referral Sharing** | Share your track or invite link; when friends join and subscribe, both accounts earn rewards per active referral terms | **Credits** |
+| **Community Publishing** | Publish your tracks or AI Music Videos to the Community Hub to receive Tips or Remixes | **Diamonds** (convertible to Credits) |
 
-Both parties benefit equally from the referral!
+*(Check your account dashboard for current referral bonus amounts and eligibility.)*
 
 ## Step-by-Step Guide
 
-### Step 1: Create a Great Song
+### Step 1: Create a Track Worth Sharing
 
-First, create music you're proud to share:
+Start in [Create Music](https://makebestmusic.com/app/create-music-new):
 
-1. Visit [Create Music](https://makebestmusic.com/app/create-music-new)
-2. Generate a song with compelling lyrics and style
-3. Review and refine until satisfied
+1. Open [Create Music](https://makebestmusic.com/app/create-music-new)
+2. Create a song with catchy hooks, clear structure tags, and detailed `Styles (Optional)`
+3. Preview and refine your track until you are happy with the result
 
 ### Step 2: Share Your Song
 
-1. Navigate to your song in your library
-2. Click the **Share** button
-3. Choose your preferred platform:
-   - Facebook
-   - Twitter/X
-   - Copy link directly
+1. Open your track in your library
+2. Click the **Share** button (or **Publish** to share in the Community)
+3. Choose how you want to distribute it:
+   - Copy your direct share link
+   - Share on X / Twitter, Facebook, or messaging apps
+   - Post to the [Community Gallery](https://makebestmusic.com/app/community)
 
-### Step 3: Friends Access Your Music
+### Step 3: Friends Listen & Join
 
-When friends click your shared link:
-- They can listen to your creation
-- They experience MakeBestMusic firsthand
-- They're introduced to the platform through your content
+When friends open your shared link:
+- They can listen to your finished track online
+- They can explore [MakeBestMusic](https://makebestmusic.com/) firsthand
+- New sign-ups receive free starter credits to try creating their own tracks
 
-### Step 4: Earn Credits
+### Step 4: Earn & Use Rewards
 
-When your friends subscribe to MakeBestMusic:
-- **You receive**: 100 credits automatically
-- **They receive**: 100 bonus credits
-- Credits appear immediately in both accounts
+- Referral credits are credited to your account according to the active referral terms shown in your dashboard
+- Community **Diamonds** earned from Tips or Remixes can be converted into **Credits** at any time
 
 ## Maximizing Your Referral Success
 
 ### Create Share-Worthy Content
 
-Tips for songs people want to share:
+Tips for songs people want to replay and share:
 
 - **Catchy hooks** that stick in memory
-- **Relatable lyrics** with universal themes
-- **Professional sound** using detailed style prompts
-- **Unique creativity** that stands out
+- **Relatable lyrics** drafted with [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)
+- **Polished sound** using clear genre, instrument, and BPM tags
+- **Visual appeal** by turning your track into a clip with [AI Music Video](https://makebestmusic.com/app/ai-music-video)
 
 ### Target the Right Platforms
 
 | Platform | Best For | Content Type |
 |----------|----------|--------------|
 | Facebook | Friends & family | Personal shares |
-| Twitter/X | Music community | Quick clips |
-| Instagram | Visual audience | Video with music |
-| YouTube | Tutorial seekers | How-I-made-this |
-| TikTok | Viral potential | Short catchy clips |
+| X / Twitter | Music & AI communities | Short audio teasers |
+| Instagram Reels | Visual audiences | AI Music Video clips |
+| YouTube / Shorts | Tutorial seekers | Behind-the-prompt showcases |
+| TikTok | Viral reach | Catchy 15–30s chorus hooks |
 
 ### Optimize Your Shares
 
-1. **Add context**: Explain your creative process
-2. **Include hashtags**: #AIMusic #MakeBestMusic
-3. **Engage with comments**: Build community
-4. **Post consistently**: Regular content performs better
+1. **Add context**: Share the prompt or story behind the song
+2. **Include hashtags**: `#AIMusic` `#MakeBestMusic`
+3. **Engage with listeners**: Reply to comments and share tips
+4. **Link your profile**: Follow the Clickable Nicknames steps in the [Official Guide](https://makebestmusic.com/guide) so Community listeners can find your socials
 
-## Tracking Your Referrals
+## Tracking Your Rewards
 
-Monitor your referral success in your account:
+Monitor your progress inside your MakeBestMusic account:
 
-- View pending referrals
-- Track earned credits
-- See subscription status
+- View referral status and earned credits
+- Track Community Diamonds and convert them into Credits when needed
 
 ## Credit Usage
 
-Use your earned credits for:
+Use your earned credits across MakeBestMusic tools:
 
-- **Song generation** - Create more music
-- **Extensions** - Build longer compositions
-- **Voice covers** - Use custom voices
-- **Premium features** - Access advanced tools
+- **Song creation** - Compose new vocal or instrumental tracks in [Create Music](https://makebestmusic.com/app/create-music-new)
+- **Extensions** - Build longer compositions up to 8 minutes
+- **AI Voice Cover** - Swap vocals or clone voices in [AI Voice Cover](https://makebestmusic.com/app/ai-cover)
+- **Stem Splitting** - Separate vocals and instruments in [AI Stem Splitter](https://makebestmusic.com/app/split-music)
 
 ## Best Practices
 
 ### Do's
 
-- Share your best work
-- Provide value to your audience
-- Be genuine about your experience
-- Respond to questions about the platform
+- Share your strongest, cleanest tracks
+- Be transparent about your creative process
+- Respond to questions from friends who want to try the platform
 
 ### Don'ts
 
-- Don't spam links
-- Don't make false promises
-- Don't share low-quality content
-- Don't pressure friends to subscribe
-
-## Community Impact
-
-When you share:
-
-- You help grow the AI music community
-- Friends discover new creative tools
-- Everyone benefits from network effects
-- Platform improves with more users
+- Don't spam links in unrelated communities
+- Don't make exaggerated or inaccurate reward promises
+- Don't upload copyrighted third-party audio to claim rewards
 
 ## Quick Links
 
 | Resource | Link |
 |----------|------|
+| AI Music Generator | [MakeBestMusic Home](https://makebestmusic.com/) |
 | Create Music | [Start Creating](https://makebestmusic.com/app/create-music-new) |
-| Your Library | [My Songs](https://makebestmusic.com/app/create-music-new) |
-| Share Guide | [Official Docs](https://makebestmusic.com/docs/getting-started/share-a-song-and-earn-credits) |
+| Community Gallery | [Explore & Publish](https://makebestmusic.com/app/community) |
+| Official Guide | [Read the Guide](https://makebestmusic.com/guide) |
 
 ---
 
-**Start sharing today!** [Create Something Amazing](https://makebestmusic.com/app/create-music-new)
+**Start sharing today!** [Create Your Next Song](https://makebestmusic.com/app/create-music-new)
