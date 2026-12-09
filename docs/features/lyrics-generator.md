@@ -1,55 +1,55 @@
-# Lyrics Generator
+# AI Lyrics Generator - Complete Guide
 
-> Transform ideas into rhythmic, creative lyrics with [MakeBestMusic](https://makebestmusic.com)
+> Transform ideas into rhythmic, creative lyrics with [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-The Lyrics Generator on [MakeBestMusic](https://makebestmusic.com/app/create-music-new) uses AI to create original, rhythmic lyrics for your songs. Whether you need a starting point or complete verses, this tool accelerates your creative process.
+The AI Lyrics Generator on [MakeBestMusic](https://makebestmusic.com/) helps you write original, rhythmic lyrics for any song concept. Whether you need a quick hook or complete multi-verse lyrics before heading into [Create Music](https://makebestmusic.com/app/create-music-new), this workflow speeds up your songwriting process.
 
 ## Features
 
-### AI-Powered Creation
+### AI-Powered Lyric Creation
 
-The lyrics generator analyzes:
+The lyrics tool analyzes:
 
 - **Themes & Topics**: What your song is about
-- **Emotional Tone**: Happy, sad, angry, hopeful
-- **Structure**: Verses, choruses, bridges
-- **Rhyme Schemes**: AABB, ABAB, etc.
-- **Syllable Patterns**: For natural melody flow
+- **Emotional Tone**: Happy, sad, intense, hopeful, or nostalgic
+- **Structure**: Intros, verses, pre-choruses, choruses, bridges, and outros
+- **Rhyme Schemes**: AABB, ABAB, ABCB, and internal rhymes
+- **Syllable Patterns**: Balanced phrasing for natural vocal melody flow
 
-### Generation Options
+### Creation Options
 
 | Option | Description | Best For |
 |--------|-------------|----------|
-| **Random Generation** | Quick, varied results | Exploration |
-| **Theme-Based** | Focused on specific topics | Targeted content |
-| **Style-Matched** | Matches genre conventions | Authentic feel |
+| **Quick In-Studio Lyrics** | Instant structured lyrics inside Custom Mode | Fast song experiments |
+| **Theme-Based** | Focused on specific stories, moods, or concepts | Targeted songwriting |
+| **Style-Matched** | Tailored to genre pacing and vocal cadence | Authentic genre feel |
 
 ## Using the Lyrics Generator
 
-### Method 1: Quick Generation
+### Method 1: Quick Creation in Workspace
 
-1. Navigate to [Create Music](https://makebestmusic.com/app/create-music-new)
-2. Click **"Make Random Lyrics"**
-3. AI generates complete lyrics instantly
-4. Edit and customize as needed
+1. Open [Create Music](https://makebestmusic.com/app/create-music-new) and switch to **Custom Mode**
+2. Click **`AI Lyrics`** in the top-right corner of the lyrics box
+3. Let the AI draft structured lyrics instantly
+4. Edit, refine, and click **Create** to turn them into a full song
 
-### Method 2: Themed Generation
+### Method 2: Dedicated Lyric Writing
 
-1. Access the dedicated [Lyrics Generator](https://makebestmusic.com/app/create-music-new)
-2. Enter your theme or topic
-3. Specify emotional tone
-4. Choose song structure
-5. Generate and refine
+1. Open the dedicated [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)
+2. Enter your theme, story, or concept
+3. Specify emotional tone and desired genre pacing
+4. Choose or customize song structure tags
+5. Refine your draft, then send it to [Create Music](https://makebestmusic.com/app/create-music-new)
 
 ## Structuring Your Lyrics
 
 ### Using Section Tags
 
-Tags help organize your song:
+Square-bracket tags help organize your song:
 
-```
+```text
 [Intro]
 (Sets the mood, often instrumental or minimal vocals)
 
@@ -80,18 +80,18 @@ Conclusion and resolution
 ### Common Structures
 
 **Standard Pop:**
-```
-Verse 1 → Chorus → Verse 2 → Chorus → Bridge → Chorus → Outro
-```
-
-**Verse-Heavy (Folk/Story):**
-```
-Verse 1 → Verse 2 → Chorus → Verse 3 → Verse 4 → Chorus → Outro
+```text
+Verse 1 -> Chorus -> Verse 2 -> Chorus -> Bridge -> Chorus -> Outro
 ```
 
-**Electronic/Dance:**
+**Verse-Heavy (Folk / Story):**
+```text
+Verse 1 -> Verse 2 -> Chorus -> Verse 3 -> Verse 4 -> Chorus -> Outro
 ```
-Intro → Build → Drop → Verse → Build → Drop → Bridge → Final Drop
+
+**Electronic / Dance:**
+```text
+Intro -> Build-up -> Drop -> Verse -> Build-up -> Drop -> Bridge -> Final Drop
 ```
 
 ## Writing Tips for Better Lyrics
@@ -101,13 +101,13 @@ Intro → Build → Drop → Verse → Build → Drop → Bridge → Final Drop
 Match syllables to natural speech patterns:
 
 **Awkward:**
-```
+```text
 I went to the supermarket today to buy
 Some vegetables and also fruit for my pie
 ```
 
 **Natural:**
-```
+```text
 Walked down to the store today
 Grabbed some fruit along the way
 ```
@@ -115,7 +115,7 @@ Grabbed some fruit along the way
 ### Rhyme Schemes
 
 **AABB (Couplets):**
-```
+```text
 The sun goes down, the stars come out (A)
 I'm thinking about what life's about (A)
 Walking down this empty street (B)
@@ -123,7 +123,7 @@ Moving to a silent beat (B)
 ```
 
 **ABAB (Alternating):**
-```
+```text
 I see you standing there alone (A)
 Under the pale moonlight (B)
 Your beauty cuts me to the bone (A)
@@ -131,7 +131,7 @@ You're such a perfect sight (B)
 ```
 
 **ABCB (Common):**
-```
+```text
 The morning brings a brand new day (A)
 With possibilities unknown (B)
 I'll find my path, I'll find my way (A)
@@ -143,13 +143,13 @@ And make this world my own (B)
 Write from genuine feeling:
 
 **Generic:**
-```
+```text
 I love you so much baby
 You make me feel amazing
 ```
 
 **Specific & Vivid:**
-```
+```text
 The way you laugh at your own jokes
 The coffee stain on your favorite shirt
 Small things that make my heart provoked
@@ -159,12 +159,12 @@ Remind me love's worth every hurt
 ### Show, Don't Tell
 
 **Telling:**
-```
+```text
 I'm so sad and lonely
 ```
 
 **Showing:**
-```
+```text
 Empty chair across the table
 Phone that never seems to ring
 Telling myself I'm still able
@@ -210,7 +210,7 @@ To forget about everything
 
 Effective hooks often contain:
 
-```
+```text
 [Emotion/State] + [Action/Image] + [Universal Truth]
 
 Example: "Rise up, reach for the sky, this is our time to fly"
@@ -223,7 +223,7 @@ Example: "Rise up, reach for the sky, this is our time to fly"
 
 For narrative songs:
 
-```
+```text
 Verse 1: Setup (Who, Where, When)
 Verse 2: Development (What happened)
 Bridge: Turning point (Realization)
@@ -253,19 +253,20 @@ Final Chorus: Resolution (New understanding)
 
 Your lyrics work best when matched to style:
 
-**Upbeat Music + Heavy Lyrics** = Interesting contrast
-**Slow Music + Simple Lyrics** = Emotional impact
-**Complex Music + Complex Lyrics** = Sophisticated feel
-**Simple Music + Clever Lyrics** = Folk/acoustic vibe
+- **Upbeat Music + Heavy Lyrics** = Interesting contrast
+- **Slow Music + Simple Lyrics** = Emotional impact
+- **Complex Music + Complex Lyrics** = Sophisticated feel
+- **Simple Music + Clever Lyrics** = Folk/acoustic vibe
 
 ## Quick Reference
 
 | Action | Link |
 |--------|------|
-| Generate Lyrics | [Create Music](https://makebestmusic.com/app/create-music-new) |
-| Create Song | [Music Generator](https://makebestmusic.com/app/create-music-new) |
-| Learn Prompting | [Prompt Guide](../prompts/structure-guide.md) |
+| Write Lyrics | [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio) |
+| Create Music | [Create Song Now](https://makebestmusic.com/app/create-music-new) |
+| AI Music Generator | [MakeBestMusic Home](https://makebestmusic.com/) |
+| Learn Prompting | [Official Guide](https://makebestmusic.com/guide) |
 
 ---
 
-**Ready to write?** [Generate Lyrics Now](https://makebestmusic.com/app/create-music-new)
+**Ready to write?** [Open AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio) or [Start Creating Music](https://makebestmusic.com/app/create-music-new)
