@@ -1,171 +1,113 @@
 # Prompt Structure Guide
 
-> The definitive guide to structuring prompts for [MakeBestMusic](https://makebestmusic.com)
+> The definitive guide to structuring prompts for [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-How you structure your prompts dramatically affects the quality of your AI-generated music. This guide covers the official recommendations from [MakeBestMusic](https://makebestmusic.com/docs/how-to/how-to-structure-prompts-for-makebestmusic-ai) plus community best practices.
+How you structure your prompts inside [Create Music](https://makebestmusic.com/app/create-music-new) directly affects the quality, arrangement, and vocal delivery of your songs. This guide follows the official recommendations in the [MakeBestMusic Guide](https://makebestmusic.com/guide).
 
-## The Five-Part Prompt Structure
+## The Official Universal Formula
 
-### 1. Genre & Style
+In **Custom Mode**, separate all style attributes with **commas (`,`)** inside the **`Styles (Optional)`** field:
 
-Define the musical category:
-
-```
-Primary Genre: Indie Pop
-Subgenre/Influence: Dream pop, shoegaze elements
+```text
+[Precise Music Genre], [1+ Core Instruments], [Clear Vocal Type / Singing Style], [Key & Tempo (BPM)], [Mood & Mix]
 ```
 
-### 2. Instrumentation
+### The Five Core Elements
 
-List key sounds:
+1. **Precise Music Genre**: Choose one clear primary genre (for example, `Indie folk`, `Synth-pop`, or `Modern R&B`).
+2. **Core Instrumentation**: List lead and supporting instruments (for example, `fingerpicked acoustic guitar, upright bass, light percussion`).
+3. **Vocal Characteristics**: Pair the **Vocal Gender** selector with descriptive delivery cues (for example, `warm baritone vocal, storytelling delivery`).
+4. **Technical Specs**: Add BPM, key, or time signature when needed (for example, `95 BPM, C major, 4/4 time`).
+5. **Mood & Mix**: Set the emotional tone and production feel (for example, `reflective, organic live-room mix`).
 
-```
-Instruments: Jangly electric guitar, warm synth pads,
-subtle bass, brush drums
-```
+> **Important Tip:** Do not enter two or more conflicting genre prompts simultaneously in the `Styles` field, as this can reduce arrangement coherence.
 
-### 3. Vocal Characteristics
+## Template: Ready-to-Paste `Styles (Optional)`
 
-Describe the voice:
-
-```
-Vocals: Female, ethereal, slightly reverbed
-Delivery: Intimate verses, soaring choruses
-```
-
-### 4. Technical Specs
-
-Include precise parameters:
-
-```
-Tempo: 115 BPM
-Key: C Major
-Time: 4/4
-```
-
-### 5. Mood & Atmosphere
-
-Set the emotional tone:
-
-```
-Mood: Nostalgic, bittersweet, dreamy
-Atmosphere: Late summer evening, golden hour light
-```
-
-## Template: Complete Prompt
-
-```
-Style: [Genre], [Subgenre], [Influences]
-Instruments: [Primary], [Secondary], [Accents]
-Vocals: [Gender], [Tone], [Delivery]
-Tempo: [BPM], [Feel]
-Mood: [Primary emotion], [Secondary], [Atmosphere]
-Production: [Sound quality], [Mix characteristics]
+```text
+[Genre], [Core Instruments], [Vocal Delivery], [BPM], [Mood], [Production Feel]
 ```
 
 ### Example: Filled Template
 
-```
-Style: Indie folk, Americana influences, acoustic-driven
-Instruments: Fingerpicked acoustic guitar, subtle violin,
-             upright bass, light percussion
-Vocals: Male, warm baritone, storytelling delivery
-Tempo: 95 BPM, laid-back shuffle
-Mood: Reflective, honest, road-trip contemplation
-Production: Organic, live-room feel, minimal processing
+```text
+Indie folk, Americana influence, fingerpicked acoustic guitar, subtle violin, upright bass, light percussion, warm baritone male vocal, storytelling delivery, 95 BPM, reflective road-trip mood, organic live-room feel
 ```
 
-## Structuring for Custom Mode
+## Structuring Lyrics & Section Tags in Custom Mode
 
-### Using Commas for Clarity
+### 1. Commas in `Styles (Optional)`
 
-Separate attributes clearly:
+Keep `Styles (Optional)` clean and comma-separated:
 
-```
-Gothic style, Alternative Metal, Ethereal timbre,
-Heavy drums, String sections, Minor key
-```
-
-### Brackets for Instructions
-
-Direct specific sections:
-
-```
-[Verse 1 - acoustic only, intimate]
-[Pre-Chorus - adding layers, building]
-[Chorus - full band, powerful]
+```text
+Dark pop, cinematic synths, deep sub-bass, atmospheric percussion, ethereal female vocal, 108 BPM, minor key
 ```
 
-### Combining Techniques
+### 2. Square Brackets in `Lyrics`
 
-```
-Style: Dark pop, cinematic, electronic
+Use square brackets (`[...]`) inside the **Lyrics** box to control song sections, bar lengths, featured instruments, and vocal shifts:
 
-[Intro - ambient, mysterious]
-(Atmospheric synths building)
+```text
+[Intro 16bars]
 
-[Verse - Female whispered vocals]
-Lyrics here...
+[Verse 1: acoustic guitar solo, intimate female vocal]
+Your verse lyrics here...
 
-[Chorus - full production, layered vocals]
-Hook lyrics here...
+[Pre-Chorus 1: building layers]
+Your pre-chorus lyrics here...
+
+[Chorus 1: full band, layered harmonies]
+Your hook lyrics here...
+
+[Interlude: 16bars]
+
+[Verse 2]
+Your second verse lyrics here...
+
+[Bridge: stripped back, emotional]
+Your bridge lyrics here...
+
+[Outro, Fade out]
 ```
 
 ## Genre-Specific Templates
 
+Copy and fill in the brackets for `Styles (Optional)`:
+
 ### Pop Template
 
-```
-Style: [Pop subgenre], modern production
-Vocals: [Gender], [characteristic], radio-ready
-Tempo: [110-130] BPM, dance-able
-Mood: [Catchy/Emotional/Party], mainstream appeal
-Hook: Strong, memorable, singable
+```text
+[Pop subgenre], [core synths or guitar], [vocal tone and delivery], [110–130 BPM], [mood], modern radio-ready mix
 ```
 
 ### Rock Template
 
-```
-Style: [Rock subgenre], guitar-driven
-Instruments: [Guitar type], [drum intensity], [bass style]
-Vocals: [Power level], [grit level]
-Energy: [Level], [build pattern]
-Production: [Raw/Polished], [live/studio feel]
+```text
+[Rock subgenre], [guitar style], [drum energy and bass], [vocal grit and power], [110–140 BPM], [raw or polished room feel]
 ```
 
 ### Electronic Template
 
-```
-Style: [Electronic subgenre], [BPM range]
-Synths: [Types], [character]
-Drums: [Pattern type], [texture]
-Bass: [Style], [weight]
-Structure: [Build/drop pattern]
+```text
+[Electronic subgenre], [synth types], [drum groove and bass weight], [120–140 BPM], [build-up and drop energy], wide stereo mix
 ```
 
-### R&B/Soul Template
+### R&B / Soul Template
 
-```
-Style: [R&B subgenre], groove-based
-Vocals: [Gender], soulful, [technique]
-Rhythm: [BPM], [groove type]
-Production: [Modern/vintage], [warmth level]
-Feel: [Smooth/Edgy], [sensuality level]
+```text
+[R&B subgenre], [keys and bassline], [soulful vocal technique], [70–100 BPM], [smooth or intimate mood], [modern or vintage warmth]
 ```
 
 ### Country Template
 
-```
-Style: [Country subgenre], [modern/traditional]
-Instruments: [Acoustic/Electric guitar], [supporting]
-Vocals: [Authentic twang level], storytelling
-Theme: [Subject matter]
-Production: [Nashville/Alternative] sound
+```text
+[Country subgenre], [acoustic and steel guitar], [storytelling vocal], [90–120 BPM], [organic Nashville feel]
 ```
 
-## Mood Vocabulary
+## Mood & Energy Vocabulary
 
 ### Energy Levels
 
@@ -177,108 +119,51 @@ Production: [Nashville/Alternative] sound
 | Intimate | Building | Anthemic |
 | Dreamy | Moving | Powerful |
 
-### Emotional Descriptors
+### Emotional & Atmospheric Cues
 
-| Positive | Negative | Neutral |
-|----------|----------|---------|
-| Joyful | Sorrowful | Mysterious |
-| Hopeful | Angry | Contemplative |
-| Triumphant | Desperate | Spacious |
-| Playful | Haunting | Ambient |
-| Euphoric | Melancholic | Atmospheric |
-
-### Atmospheric Words
-
-```
-Time-based: Dawn, midnight, golden hour, twilight
-Place-based: Urban, coastal, forest, desert, mountain
-Weather: Rainy, sunny, stormy, foggy, clear
-Seasonal: Spring bloom, summer heat, autumn falling, winter chill
-```
+- **Positive**: `joyful, hopeful, triumphant, playful, euphoric`
+- **Reflective / Dark**: `melancholic, wistful, haunting, mysterious, suspenseful`
+- **Time & Place**: `dawn, golden hour, midnight, urban night, coastal, forest, rain`
 
 ## Common Mistakes & Fixes
 
 ### Too Vague
 
-❌ `Happy pop song`
-
-✅ `Upbeat synth-pop with bright, cheerful energy, female vocals with playful delivery, 122 BPM, summer party atmosphere`
+- **Avoid**: `Happy pop song`
+- **Better**: `Upbeat synth-pop, bright cheerful energy, playful female vocal, 122 BPM, summer party mood`
 
 ### Conflicting Instructions
 
-❌ `Calm relaxing song with aggressive drums and screaming`
-
-✅ `Dynamic contrast: Calm verses with gentle instrumentation building to intense choruses with powerful drums`
+- **Avoid**: `Calm relaxing song with aggressive drums and screaming`
+- **Better**: Keep `Styles` cohesive, and use section tags in Lyrics (`[Verse: calm acoustic]` -> `[Chorus: powerful drums]`) for dynamic contrast
 
 ### Missing Key Elements
 
-❌ `Rock music`
+- **Avoid**: `Rock music`
+- **Better**: `Alternative rock, jangly electric guitars, driving drums, raspy male vocal, 128 BPM, nostalgic 90s energy`
 
-✅ `Alternative rock with jangly guitars, driving drums, male vocals with slight rasp, 128 BPM, nostalgic 90s energy`
+### Over-Complicated Prose in `Styles`
 
-### Over-Complicated
-
-❌ `A song that sounds like if you combined the best elements of multiple genres while incorporating unique textures and experimental approaches to traditional songwriting with innovative production techniques...`
-
-✅ `Genre fusion: Rock foundation with electronic textures, experimental production, ambient interludes`
-
-## Advanced Structuring
-
-### Nested Instructions
-
-```
-Style: Indie rock (
-  Guitars: jangly, reverbed
-  Drums: energetic, live feel
-  Bass: melodic, prominent
-)
-Vocals: Male (
-  Tone: warm, slightly nasal
-  Style: conversational, emotive
-)
-```
-
-### Section-Specific Styles
-
-```
-[Verse]
-Style: Stripped, acoustic foundation
-Vocals: Soft, intimate
-
-[Chorus]
-Style: Full band, electric
-Vocals: Powerful, belting
-
-[Bridge]
-Style: Electronic elements enter
-Vocals: Processed, ethereal
-```
-
-### Progressive Complexity
-
-```
-0:00-0:30 | Intro: Ambient, building
-0:30-1:15 | Verse: Minimal, establishing
-1:15-1:45 | Chorus: Full arrangement
-1:45-2:15 | Verse: Slight variations
-2:15-2:45 | Chorus: Added layers
-2:45-3:15 | Bridge: Complete shift
-3:15-3:45 | Final: Maximum intensity
-```
+- **Avoid**: Long full-sentence essays in `Styles (Optional)`
+- **Better**: Concise comma-separated tags (`Indie rock, electronic textures, ambient interludes, 118 BPM`)
 
 ## Quick Reference Card
 
 | Element | Format | Example |
 |---------|--------|---------|
 | Genre | `[Main], [Sub]` | `Pop, Synth-pop` |
-| Instruments | `[Primary], [Support]` | `Guitar, synths, drums` |
-| Vocals | `[Gender], [Quality]` | `Female, warm, breathy` |
-| Tempo | `[BPM], [Feel]` | `120 BPM, driving` |
+| Instruments | `[Primary], [Support]` | `Acoustic guitar, synths, drums` |
+| Vocals | `[Tone], [Delivery]` | `Warm breathy female vocal` |
+| Tempo | `[BPM], [Feel]` | `120 BPM, driving groove` |
 | Mood | `[Emotion], [Atmosphere]` | `Hopeful, sunrise energy` |
-| Production | `[Quality], [Style]` | `Polished, modern` |
+| Production | `[Quality], [Mix]` | `Polished, modern stereo mix` |
+
+## Related Resources
+
+- **[AI Music Generator](https://makebestmusic.com/)** - MakeBestMusic homepage
+- **[AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)** - Draft structured lyrics with section tags
+- **[Official Guide](https://makebestmusic.com/guide)** - Full documentation on Meta Tags, `Persona`, and `Reference`
 
 ---
 
-**Practice your prompts:** [Create Music Now](https://makebestmusic.com/app/create-music-new)
-
-Learn more: [How to Structure Prompts](https://makebestmusic.com/docs/how-to/how-to-structure-prompts-for-makebestmusic-ai)
+**Practice your prompts:** [Open Create Music](https://makebestmusic.com/app/create-music-new)
