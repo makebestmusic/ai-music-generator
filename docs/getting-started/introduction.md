@@ -1,81 +1,74 @@
 # Introduction to AI Music Generation
 
-> Learn the fundamentals of AI-powered music creation with [MakeBestMusic](https://makebestmusic.com)
+> Learn the fundamentals of AI-powered music creation with [MakeBestMusic](https://makebestmusic.com/)
 
 ## What is MakeBestMusic?
 
-[MakeBestMusic](https://makebestmusic.com) is a cutting-edge AI music generation platform that uses machine learning to compose, arrange, and produce music with remarkable creativity and precision. The platform transforms your text descriptions into professional-quality songs complete with vocals, instruments, and production.
+[MakeBestMusic](https://makebestmusic.com/) is an all-in-one AI music generation platform that uses machine learning to compose, arrange, and produce music. It turns text descriptions, structured lyrics, and audio references into complete songs with vocals, instruments, and studio-ready arrangements.
 
 ## Core Capabilities
 
 ### AI Music Generator
 
-The heart of MakeBestMusic is its [AI Music Generator](https://makebestmusic.com/app/create-music-new). This powerful tool allows you to:
+The heart of the platform is its [AI Music Generator](https://makebestmusic.com/). Inside the [Create Music](https://makebestmusic.com/app/create-music-new) workspace, you can:
 
-- **Generate complete songs** with vocals in one click
-- **Create instrumental music** for any mood or purpose
-- **Customize every aspect** including genre, tempo, and style
+- **Create complete songs** with vocals from a single prompt or full lyrics
+- **Create instrumental music** by switching on the **Instrumental** toggle
+- **Customize every detail** including genre, instruments, `Vocal Gender`, `v-Vox`, and BPM
 
-### Lyrics Generator
+### AI Lyrics Studio
 
-Transform your ideas into rhythmic lyrics with the built-in [Lyrics Generator](https://makebestmusic.com/app/create-music-new):
+Transform your ideas into rhythmic, structured lyrics with [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio):
 
-- AI-powered creative writing
-- Theme-based lyric generation
-- Structure tags for verses, choruses, and bridges
+- AI-assisted songwriting tailored to your theme and mood
+- Structure tags for intros, verses, pre-choruses, choruses, and bridges
+- One-click **`AI Lyrics`** generation inside Custom Mode
 
-### AI Singing Generator
+### AI Voice Cover & Song Translation
 
-Create stunning vocal performances with synthesized voices:
+- **[AI Voice Cover](https://makebestmusic.com/app/ai-cover)**: Swap vocals on existing tracks using the Public Voice Library or your own cloned voice model
+- **[AI Song Translator](https://makebestmusic.com/app/translate-track)**: Translate and re-sing songs across 62 languages while preserving rhythm and style
 
-- Multiple voice styles and timbres
-- Male and female vocal options
-- Emotional expression control
+### Video & Audio Post-Production
 
-### Voice Cover System
-
-Use your own voice to cover any song with the [Voice Cover](https://makebestmusic.com/docs/getting-started/use-your-own-voice-to-cover-any-song) feature:
-
-- Train custom voice models
-- Apply your voice to generated music
-- Professional-quality voice synthesis
+- **[AI Music Video](https://makebestmusic.com/app/ai-music-video)**: Turn finished tracks into beat-synced story or lyric music videos
+- **[AI Stem Splitter](https://makebestmusic.com/app/split-music)**: Separate vocals, drums, bass, and backing instruments for DAW mixing
 
 ## Getting Started
 
 ### Step 1: Create an Account
 
-Visit [makebestmusic.com](https://makebestmusic.com) and sign up for a free account to start creating music.
+Visit [makebestmusic.com](https://makebestmusic.com/) and sign up for a free account to receive starter credits for online creation and preview.
 
-### Step 2: Access the Create Music Interface
+### Step 2: Open Create Music
 
-Navigate to the [Create Music](https://makebestmusic.com/app/create-music-new) page to begin your musical journey.
+Navigate to the [Create Music](https://makebestmusic.com/app/create-music-new) workspace to begin.
 
 ### Step 3: Choose Your Mode
 
-MakeBestMusic offers two creation modes:
+MakeBestMusic offers three creation modes:
 
 | Mode | Best For | Features |
 |------|----------|----------|
-| **Simple Mode** | Beginners | One-click generation, natural language descriptions |
-| **Custom Pro Mode** | Advanced users | Full creative control, structured lyrics, detailed specs |
+| **Simple Mode** | Beginners | Single-prompt creation from natural language descriptions |
+| **Custom Mode** | Full control | Structured lyrics, `Styles (Optional)`, `Vocal Gender`, `Persona`, `Reference`, and `Advanced Options` |
+| **Inspo Mode** | Audio remixing | Reshape existing audio across seven guided workflows |
 
-### Step 4: Write Your First Song
+### Step 4: Write Your Lyrics
 
-Enter your lyrics or click "Make Random Lyrics" to let the AI generate creative content for you.
+In **Custom Mode**, enter your own structured lyrics or click **`AI Lyrics`** to draft them automatically.
 
-### Step 5: Define Your Style
+### Step 5: Define Your Styles
 
-This is the most important step! Provide detailed style descriptions:
+Enter comma-separated attributes in `Styles (Optional)`:
 
+```text
+Upbeat pop, acoustic guitar, bright female vocal, summer vibes, 120 BPM
 ```
-Upbeat pop with acoustic elements
-Female vocals, energetic delivery
-Summer vibes, 120 BPM
-```
 
-### Step 6: Generate
+### Step 6: Click Create
 
-Click "Create" and watch the AI bring your musical vision to life!
+Click **`Create`** and preview your track online in seconds.
 
 ## Understanding the Platform
 
@@ -83,68 +76,70 @@ Click "Create" and watch the AI bring your musical vision to life!
 
 MakeBestMusic uses a credit-based system:
 
-- Each song generation consumes credits
-- [Share your songs](https://makebestmusic.com/docs/getting-started/share-a-song-and-earn-credits) to earn additional credits
-- Various subscription tiers available
+- New sign-ups receive free starter credits for online creation and preview
+- Share tracks in the [Community Gallery](https://makebestmusic.com/app/community) to earn community rewards
+- Paid subscriptions unlock MP3/WAV downloads, stem exports, and commercial licensing
 
-### Music Gallery
+### Community Gallery
 
-Explore the [Music Gallery](https://makebestmusic.com/app/create-music-new) to:
+Explore the [Community Gallery](https://makebestmusic.com/app/community) to:
 
 - Listen to songs created by other users
-- Find inspiration for your projects
-- Discover new styles and genres
+- Discover effective style tag combinations
+- Find inspiration for your next project
 
-### ReCreate Feature
+### Create Similar Feature
 
-Found a song you love? Use the ReCreate feature:
+Found a track you love on the homepage Showcase or Community?
 
-1. Navigate to the song's details page
-2. Click "ReCreate It"
-3. Lyrics and style automatically populate
-4. Generate your own version!
+1. Open the track options
+2. Click **`Create Similar`**
+3. Adapt the style and lyrics in [Create Music](https://makebestmusic.com/app/create-music-new) to make your own version
 
 ## Key Concepts
 
 ### Prompts
 
-Prompts are text descriptions that tell the AI what kind of music to create. The more specific your prompt, the better the results.
+Prompts are text descriptions that guide what kind of music MakeBestMusic creates. Specific genre, instrument, vocal, and tempo cues produce stronger results.
 
 ### Style Descriptions
 
 Style descriptions define the musical characteristics:
 
-- **Genre**: Pop, Rock, Jazz, Electronic, etc.
-- **Mood**: Happy, Sad, Energetic, Calm
-- **Instruments**: Guitar, Piano, Synths, Drums
+- **Genre**: Pop, Rock, Jazz, Electronic, K-Pop, and more
+- **Mood**: Happy, Sad, Energetic, Calm, Nostalgic
+- **Instruments**: Acoustic Guitar, Piano, Synths, Drums
 - **Tempo**: BPM (beats per minute)
-- **Vocals**: Male/Female, Tone, Style
+- **Vocals**: `Vocal Gender` selector plus descriptive vocal tone in `Styles`
 
 ### Meta Tags
 
-Special tags that control song structure:
+Square-bracket tags that guide song structure:
 
-- `[Verse]` - Mark verse sections
-- `[Chorus]` - Mark chorus sections
-- `[Bridge]` - Mark bridge sections
-- `[Outro]` - Mark ending sections
+- `[Intro]` - Opening instrumental or atmosphere
+- `[Verse]` - Main storytelling sections
+- `[Pre-Chorus]` - Build-up leading into the hook
+- `[Chorus]` - Main hook and central message
+- `[Bridge]` - Contrast and musical shift
+- `[Outro]` - Closing section
 
 ## Next Steps
 
-Ready to dive deeper? Continue with these guides:
+Ready to dive deeper? Explore these official resources:
 
-1. **[Create Your First Song](./create-first-song.md)** - Detailed step-by-step tutorial
-2. **[Writing Effective Prompts](../tutorials/writing-prompts.md)** - Master prompt engineering
-3. **[Genre & Style Guide](../resources/genres.md)** - Explore all supported styles
+1. **[Official Guide](https://makebestmusic.com/guide)** - Complete walkthrough for Create Music, Extend Music, Persona, Reference, and Meta Tags
+2. **[All AI Music Tools](https://makebestmusic.com/online-tools)** - Browse every creation, editing, and genre tool
+3. **[AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)** - Start writing structured song lyrics
 
 ## Quick Links
 
 | Resource | Description |
 |----------|-------------|
-| [Create Music](https://makebestmusic.com/app/create-music-new) | Start creating now |
-| [Documentation](https://makebestmusic.com/docs/getting-started/introduction) | Official docs |
-| [Music Gallery](https://makebestmusic.com/app/create-music-new) | Explore creations |
+| [AI Music Generator](https://makebestmusic.com/) | MakeBestMusic homepage |
+| [Create Music](https://makebestmusic.com/app/create-music-new) | Start creating songs now |
+| [Official Guide](https://makebestmusic.com/guide) | Full user guide and documentation |
+| [Community Gallery](https://makebestmusic.com/app/community) | Explore user creations |
 
 ---
 
-**Ready to create your first song?** [Let's go!](./create-first-song.md)
+**Ready to create your first song?** [Start Creating Music](https://makebestmusic.com/app/create-music-new)
