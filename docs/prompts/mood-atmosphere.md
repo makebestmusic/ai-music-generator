@@ -1,304 +1,189 @@
 # Mood & Atmosphere Prompts
 
-> Set the emotional tone for your AI-generated music on [MakeBestMusic](https://makebestmusic.com)
+> Set the emotional tone for your AI songs on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-Mood and atmosphere are crucial for creating emotionally resonant music. This guide provides vocabulary and prompt structures for every emotional context.
+Mood and atmosphere cues shape how [MakeBestMusic](https://makebestmusic.com/) chooses chord progressions, vocal delivery, and instrumentation.
+
+- **In Custom Mode**: Paste any comma-separated cue below into **`Styles (Optional)`** alongside your genre, instruments, and BPM.
+- **In Simple Mode**: Combine an atmosphere cue with a short topic description (for example, `"An uplifting, hopeful indie song about new beginnings at dawn"`).
 
 ## Happy & Uplifting
 
 ### Pure Joy
 
-```
-Mood: Joyful, celebratory, euphoric
-Atmosphere: Sunny day, carefree dancing, pure happiness
-Energy: High, bouncing, irresistible
-Feel: Like laughing with friends, summer memories
+```text
+Joyful, celebratory, euphoric, bright sunny energy, upbeat bouncy groove, carefree feel-good mood
 ```
 
 ### Hopeful
 
-```
-Mood: Hopeful, optimistic, forward-looking
-Atmosphere: Dawn breaking, new beginnings, fresh start
-Energy: Building, ascending, inspiring
-Feel: Light at the end of the tunnel, possibilities ahead
+```text
+Hopeful, optimistic, inspiring, ascending arrangement, warm morning atmosphere, uplifting crescendo
 ```
 
 ### Triumphant
 
-```
-Mood: Triumphant, victorious, accomplished
-Atmosphere: Crossing the finish line, overcoming obstacles
-Energy: Powerful, soaring, anthem-like
-Feel: Arms raised, crowd cheering, achievement
+```text
+Triumphant, victorious, powerful soaring anthem, proud energetic drive, stadium-ready climax
 ```
 
 ### Playful
 
-```
-Mood: Playful, whimsical, fun
-Atmosphere: Childhood games, innocent mischief
-Energy: Bouncy, unpredictable, lighthearted
-Feel: Carefree spirit, gentle humor
+```text
+Playful, whimsical, lighthearted, bouncy unpredictable rhythm, bright cheerful mood
 ```
 
 ## Sad & Melancholic
 
 ### Heartbreak
 
-```
-Mood: Heartbroken, devastated, raw
-Atmosphere: Empty room, rainy window, memories haunting
-Energy: Heavy, dragging, weighted
-Feel: The moment after goodbye, tears falling
+```text
+Heartbroken, raw emotional weight, slow heavy pacing, lonely late-night atmosphere, vulnerable vocal
 ```
 
 ### Melancholic
 
-```
-Mood: Melancholic, bittersweet, wistful
-Atmosphere: Autumn leaves, old photographs, fading light
-Energy: Gentle, flowing, reflective
-Feel: Beautiful sadness, accepting grief
+```text
+Melancholic, bittersweet, wistful, gentle reflective flow, autumn twilight mood, tender sadness
 ```
 
 ### Longing
 
-```
-Mood: Longing, yearning, distant
-Atmosphere: Looking at stars, missing someone far away
-Energy: Reaching, stretching, unfulfilled
-Feel: The ache of distance, hope for reunion
+```text
+Longing, yearning, distant spacious reverb, reaching melody, emotional ache
 ```
 
 ### Nostalgic
 
-```
-Mood: Nostalgic, reminiscent, sentimental
-Atmosphere: Old songs, childhood home, simpler times
-Energy: Warm, soft, embracing
-Feel: Happy memories with sad awareness they're gone
+```text
+Nostalgic, reminiscent, sentimental, warm soft vintage tone, bittersweet memories
 ```
 
 ## Intense & Powerful
 
 ### Angry
 
-```
-Mood: Angry, fierce, aggressive
-Atmosphere: Storm breaking, walls closing in
-Energy: Explosive, relentless, powerful
-Feel: Fists clenched, voice raised, breaking point
+```text
+Angry, fierce, aggressive, explosive relentless energy, tense driving impact
 ```
 
 ### Passionate
 
-```
-Mood: Passionate, intense, burning
-Atmosphere: Fire in the heart, unstoppable drive
-Energy: Consuming, overwhelming, powerful
-Feel: All-in commitment, nothing held back
+```text
+Passionate, intense, burning drive, consuming emotional delivery, high-intensity arrangement
 ```
 
 ### Epic
 
-```
-Mood: Epic, grand, monumental
-Atmosphere: Mountain peaks, vast horizons, hero's journey
-Energy: Building waves, crescendos, climactic
-Feel: Larger than life, destiny calling
+```text
+Epic, grand, monumental, sweeping cinematic swells, dramatic climax
 ```
 
 ### Rebellious
 
-```
-Mood: Rebellious, defiant, non-conformist
-Atmosphere: Breaking rules, standing up, fighting back
-Energy: Charged, confrontational, unapologetic
-Feel: Middle finger to convention, own path
+```text
+Rebellious, defiant, charged confrontational energy, unapologetic raw attitude
 ```
 
 ## Calm & Peaceful
 
 ### Serene
 
-```
-Mood: Serene, peaceful, tranquil
-Atmosphere: Still lake, morning meditation, gentle breeze
-Energy: Minimal, floating, breathing
-Feel: Complete calm, present moment, no worries
+```text
+Serene, peaceful, tranquil, minimal floating texture, gentle breathing pace, meditative calm
 ```
 
 ### Dreamy
 
-```
-Mood: Dreamy, ethereal, floating
-Atmosphere: Clouds, soft focus, between sleep and wake
-Energy: Drifting, weightless, suspended
-Feel: Daydreaming, imagination wandering
+```text
+Dreamy, ethereal, weightless, soft-focus ambient shimmer, suspended floating mood
 ```
 
 ### Contemplative
 
-```
-Mood: Contemplative, thoughtful, introspective
-Atmosphere: Quiet room, journal writing, deep thought
-Energy: Still, focused, internal
-Feel: Processing life, seeking understanding
+```text
+Contemplative, thoughtful, introspective, still focused atmosphere, intimate quiet space
 ```
 
 ### Cozy
 
-```
-Mood: Cozy, warm, comfortable
-Atmosphere: Blankets, fireplace, hot drink
-Energy: Gentle, nurturing, safe
-Feel: Home, belonging, protected
+```text
+Cozy, warm, comfortable, gentle nurturing groove, soft intimate warmth
 ```
 
 ## Dark & Mysterious
 
 ### Mysterious
 
-```
-Mood: Mysterious, enigmatic, intriguing
-Atmosphere: Fog, shadows, unanswered questions
-Energy: Lurking, hinting, concealing
-Feel: Something hidden, curiosity piqued
+```text
+Mysterious, enigmatic, intriguing, shadowy lurking tension, subtle atmospheric cues
 ```
 
 ### Dark
 
-```
-Mood: Dark, ominous, foreboding
-Atmosphere: Midnight, abandoned places, approaching storm
-Energy: Heavy, oppressive, building dread
-Feel: Danger lurking, unease, tension
+```text
+Dark, ominous, foreboding, heavy oppressive weight, midnight storm tension
 ```
 
 ### Haunting
 
-```
-Mood: Haunting, spectral, lingering
-Atmosphere: Empty halls, echoes, persistent memories
-Energy: Ghostly, present-but-distant, unresolved
-Feel: Can't shake the feeling, stays with you
+```text
+Haunting, spectral, lingering echoes, ghostly distant atmosphere, unresolved tension
 ```
 
 ### Cinematic Tension
 
-```
-Mood: Suspenseful, tense, edge-of-seat
-Atmosphere: Chase scene, clock ticking, stakes high
-Energy: Pulsing, urgent, accelerating
-Feel: Heart pounding, breath held, anticipation
+```text
+Suspenseful, tense, urgent pulsing rhythm, accelerating stakes, dramatic anticipation
 ```
 
 ## Romantic
 
 ### Falling in Love
 
-```
-Mood: Romantic, enchanted, captivated
-Atmosphere: First meeting, butterflies, magic in the air
-Energy: Fluttery, exciting, overwhelming
-Feel: Can't stop smiling, world disappearing
+```text
+Romantic, enchanted, fluttery exciting energy, warm glowing atmosphere, bright affection
 ```
 
 ### Deep Love
 
-```
-Mood: Devoted, secure, profound
-Atmosphere: Years together, unspoken understanding
-Energy: Steady, warm, unshakeable
-Feel: Home in a person, complete trust
+```text
+Devoted, secure, steady warm groove, sincere heartfelt tenderness
 ```
 
 ### Sensual
 
-```
-Mood: Sensual, intimate, alluring
-Atmosphere: Low lights, close proximity, chemistry
-Energy: Slow-burning, magnetic, inviting
-Feel: Physical connection, desire, attraction
+```text
+Sensual, intimate, alluring, slow-burning magnetic groove, low-light late-night mood
 ```
 
 ### Heartfelt
 
-```
-Mood: Heartfelt, genuine, sincere
-Atmosphere: Honest conversation, vulnerability, connection
-Energy: Open, tender, trusting
-Feel: Walls down, true self shown
+```text
+Heartfelt, genuine, sincere, open tender delivery, vulnerable emotional warmth
 ```
 
 ## Time & Place Atmospheres
 
+Combine these quick modifiers with any genre in `Styles (Optional)`:
+
 ### Time of Day
 
-```
-Dawn: Fresh, hopeful, awakening, quiet promise
-Morning: Energetic, bright, productive, optimistic
-Afternoon: Warm, active, full, engaged
-Golden Hour: Nostalgic, beautiful, fleeting, magical
-Evening: Winding down, reflective, transitional
-Night: Mysterious, intimate, introspective, free
-Midnight: Dark, intense, solitary, limitless
+```text
+Dawn: fresh, hopeful, awakening, quiet promise
+Morning: energetic, bright, upbeat, optimistic
+Golden Hour: warm, nostalgic, glowing, bittersweet
+Night: mysterious, intimate, smooth, introspective
+Midnight: dark, intense, solitary, atmospheric
 ```
 
-### Seasons
+### Seasons & Locations
 
-```
-Spring: Renewal, growth, fresh, blossoming
-Summer: Freedom, heat, adventure, peak
-Autumn: Change, beauty in decay, preparation
-Winter: Stillness, introspection, resilience, stark beauty
-```
-
-### Locations
-
-```
-City: Energy, anonymity, possibility, chaos
-Ocean: Vastness, power, peace, eternal
-Mountains: Majesty, challenge, perspective, achievement
-Forest: Mystery, nature, hidden, alive
-Desert: Isolation, clarity, stark, timeless
-Home: Safety, comfort, belonging, memories
-```
-
-## Combining Moods
-
-### Bittersweet Combinations
-
-```
-Happy + Sad = Bittersweet nostalgia
-Hope + Loss = Moving on
-Love + Pain = Complicated relationship
-Joy + Anxiety = Nervous excitement
-```
-
-### Dynamic Shifts
-
-```
-Start: Melancholic, heavy
-Build: Determined, rising
-Peak: Triumphant, free
-End: Peaceful, resolved
-```
-
-## Quick Reference
-
-| Basic Mood | Nuanced Alternatives |
-|------------|---------------------|
-| Happy | Euphoric, gleeful, content, playful |
-| Sad | Melancholic, grieving, wistful, lonely |
-| Angry | Furious, frustrated, defiant, bitter |
-| Calm | Serene, peaceful, meditative, grounded |
-| Love | Passionate, tender, devoted, longing |
-| Fear | Anxious, terrified, uneasy, paranoid |
-
----
-
-**Set the mood:** [Create Music](https://makebestmusic.com/app/create-music-new)
+```text
+Spring: fresh, blossoming, light renewal
+Summer: sunlit, energetic, carefree, warm
+Autumn: crisp, reflective, bittersweet change
+Winter: still, stark, introspective, cold beauty
+City Night: neon energy
