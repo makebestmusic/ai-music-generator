@@ -2,156 +2,74 @@
 
 <p align="center">
   <a href="https://makebestmusic.com">
-    <img src="https://makebestmusic.com/_next/image?url=%2Ficon-128.png&w=128&q=75" alt="MakeBestMusic Logo" width="128" height="128">
+    <img src="https://makebestmusic.com/icon-128.png" alt="MakeBestMusic Logo" width="128" height="128">
   </a>
 </p>
 
 <p align="center">
-  <strong>AI-Powered Music Generation Platform</strong>
+  <strong>AI-Powered Music Generation &amp; Audio Production Platform</strong>
 </p>
 
 > A comprehensive guide to AI-powered music generation and the [MakeBestMusic](https://makebestmusic.com) platform
-
-[![Website](https://img.shields.io/badge/Website-MakeBestMusic-blue)](https://makebestmusic.com)
-[![Documentation](https://img.shields.io/badge/Docs-Getting%20Started-green)](https://makebestmusic.com/docs/getting-started/introduction)
-[![Create Music](https://img.shields.io/badge/Try-Create%20Music-orange)](https://makebestmusic.com/app/create-music-new)
 
 ## What is AI Music Generation?
 
 AI music generation uses machine learning algorithms to compose, arrange, and produce music. Modern AI music generators leverage deep learning techniques including:
 
-- **Neural Networks**: Learn patterns from thousands of music compositions
-- **RNNs & LSTMs**: Model temporal dependencies in musical sequences
-- **GANs**: Generate realistic audio through adversarial training
-- **Transformers**: Handle long-range musical structures and dependencies
+- **Neural Networks**: Learn patterns across melody, harmony, and rhythm
+- **Transformers & Sequence Models**: Handle long-range song structures such as verses, choruses, and bridges
+- **Diffusion & Audio Synthesis Models**: Render studio-style vocals and multi-instrument arrangements from text prompts
 
 ## About MakeBestMusic
 
-[MakeBestMusic](https://makebestmusic.com) is a cutting-edge AI music generation platform that transforms text descriptions into professional-quality music. Whether you're a content creator, musician, or hobbyist, MakeBestMusic empowers you to create unique songs with just a few clicks.
+[MakeBestMusic](https://makebestmusic.com) is an all-in-one AI music generation platform that turns text descriptions, lyrics, and audio references into complete tracks. Whether you are a content creator, musician, or producer, MakeBestMusic lets you compose songs, create music videos, translate vocals across languages, and split stems in one browser workspace.
 
 ### Key Features
 
 | Feature | Description | Link |
 |---------|-------------|------|
-| **AI Music Generator** | Generate complete songs with vocals from text prompts | [Try Now](https://makebestmusic.com/app/create-music-new) |
-| **Lyrics Generator** | Transform ideas into rhythmic, creative lyrics | [Create Lyrics](https://makebestmusic.com/app/create-music-new) |
-| **Voice Cover** | Use your own voice to cover any song | [Learn More](https://makebestmusic.com/docs/getting-started/use-your-own-voice-to-cover-any-song) |
-| **Instrumental Music** | Create wordless compositions for any mood | [Generate](https://makebestmusic.com/app/create-music-new) |
-| **Music Mastering** | AI-powered professional audio mastering | [Master Audio](https://makebestmusic.com/app/create-music-new) |
-| **Split Music** | Separate tracks into individual components | [Split Tracks](https://makebestmusic.com/app/create-music-new) |
+| **AI Music Generator** | Create complete songs with vocals or instrumentals from text prompts | [Try Now](https://makebestmusic.com/) |
+| **AI Lyrics Generator** | Draft structured verses, hooks, and genre-ready lyrics | [Create Lyrics](https://makebestmusic.com/app/ai-lyrics-studio) |
+| **AI Voice Cover** | Swap vocals or clone your singing voice to cover any track | [Try AI Cover](https://makebestmusic.com/app/ai-cover) |
+| **AI Song Translator** | Translate and re-sing tracks across 62 languages while keeping rhythm | [Translate Track](https://makebestmusic.com/app/translate-track) |
+| **AI Music Video** | Turn finished songs into beat-synced story or lyric music videos | [Create Video](https://makebestmusic.com/app/ai-music-video) |
+| **AI Stem Splitter** | Separate vocals, drums, bass, and backing instruments for DAW mixing | [Split Tracks](https://makebestmusic.com/app/split-music) |
+| **AI Vocal Remover** | Isolate clean vocals or remove lead singing for karaoke and practice | [Remove Vocals](https://makebestmusic.com/vocal-remover) |
+| **All AI Music Tools** | Access AI Mastering, AI MIDI Generator, Audio Converter, and 15+ genres | [Browse Tools](https://makebestmusic.com/online-tools) |
 
 ## Documentation
 
-### Getting Started
+All official guides are maintained in the [MakeBestMusic User Guide](https://makebestmusic.com/guide):
 
-- [Introduction to MakeBestMusic](./docs/getting-started/introduction.md) - Platform overview and first steps
-- [Create Your First Song](./docs/getting-started/create-first-song.md) - Step-by-step tutorial
-- [Creating Longer Songs](./docs/getting-started/creating-longer-songs.md) - Extend and develop compositions
-- [Share & Earn Credits](./docs/getting-started/share-and-earn.md) - Referral program guide
-
-### Features Guide
-
-- [AI Music Generator](./docs/features/ai-music-generator.md) - Complete guide to music creation
-- [Voice Cover System](./docs/features/voice-cover.md) - Train and use custom voices
-- [Lyrics Generator](./docs/features/lyrics-generator.md) - AI-powered lyric writing
-- [Music Extension](./docs/features/music-extension.md) - Build longer compositions
-
-### Tutorials
-
-- [Writing Effective Prompts](./docs/tutorials/writing-prompts.md) - Master the art of AI prompting
-- [Spoken Word & Narration](./docs/tutorials/spoken-word.md) - Add speech to your music
-- [Fixing Lyric Errors](./docs/tutorials/fixing-lyrics.md) - Edit and correct generated lyrics
-- [Advanced Techniques](./docs/tutorials/advanced-techniques.md) - Pro tips and tricks
-
-### Prompt Engineering
-
-- [Prompt Structure Guide](./docs/prompts/structure-guide.md) - How to structure effective prompts
-- [Genre & Style Prompts](./docs/prompts/genre-styles.md) - Prompts for every music genre
-- [Mood & Atmosphere](./docs/prompts/mood-atmosphere.md) - Setting the emotional tone
-- [Prompt Templates](./docs/prompts/templates.md) - Ready-to-use prompt examples
-
-### Resources
-
-- [Music Genres Reference](./docs/resources/genres.md) - Complete list of supported genres
-- [Meta Tags Guide](./docs/resources/meta-tags.md) - Special tags for song structure
-- [FAQ](./docs/resources/faq.md) - Frequently asked questions
-- [Glossary](./docs/resources/glossary.md) - AI music terminology
+- **Getting Started**: Platform introduction, Simple Mode vs. Custom Mode, and Instrumental generation
+- **Song Extension & Arrangement**: Extend tracks up to 8 minutes and merge segments with `Get Whole Song`
+- **Persona & Reference**: Save custom vocal personas and adapt existing melodies, styles, or hummed audio
+- **AI Music Video**: Pro Mode (Story & Lip Sync) and Lite Mode workflows
+- **AI Voice Cover & Split Music**: Vocal timbre swapping, voice cloning fidelity, and 5-stem / 12-stem separation
+- **Meta Tags & Prompt Engineering**: Structural tags (`[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Outro]`), vocal tags, and genre references
 
 ## Quick Start
 
 ### 1. Access the Platform
 
-Visit [MakeBestMusic](https://makebestmusic.com) and create an account to get started.
+Visit [MakeBestMusic](https://makebestmusic.com) and sign up to receive free starter credits for online creation and preview.
 
 ### 2. Choose Your Mode
 
-- **Simple Mode**: Perfect for beginners - describe your song in natural language
-- **Custom Pro Mode**: Full creative control with structured lyrics and detailed style specs
+- **Simple Mode**: Describe your song idea in plain language and let MakeBestMusic compose lyrics and music automatically
+- **Custom Mode**: Control structured lyrics, `Styles (Optional)`, `Vocal Gender`, `Persona`, `Reference`, and `Advanced Options` (`Exclude styles`, `Weirdness`, `Style Influence`)
+- **Inspo Mode**: Reshape and reimagine existing audio across seven creative workflows
 
 ### 3. Write Your Prompt
 
-```
-Style: Upbeat pop with acoustic guitar
-Mood: Happy, energetic, summer vibes
-Tempo: 120 BPM
-Vocals: Female, bright and cheerful
-```
+Enter comma-separated style attributes in the **Styles** field, and use bracketed tags in the **Lyrics** box to guide song structure:
 
-### 4. Generate & Refine
+```text
+Styles: Upbeat pop, acoustic guitar, happy summer vibes, 120 BPM, bright female vocal
 
-Click "Create" and let the AI work its magic. Iterate on your prompt to perfect your song.
-
-## How AI Music Generation Works
-
-```mermaid
-graph LR
-    A[Text Prompt] --> B[AI Processing]
-    B --> C[Music Composition]
-    C --> D[Audio Synthesis]
-    D --> E[Final Song]
-```
-
-1. **Input**: You provide a text description of your desired music
-2. **Analysis**: AI interprets genre, mood, instruments, and structure
-3. **Composition**: Neural networks generate melody, harmony, and rhythm
-4. **Synthesis**: Audio is rendered with realistic instruments and vocals
-5. **Output**: A complete, professional-quality song
-
-## Best Practices for AI Music
-
-### Do's
-
-- Be specific about genre, mood, and instruments
-- Use descriptive language for emotional tone
-- Include tempo/BPM when precision matters
-- Experiment with different prompt structures
-- Iterate and refine based on results
-
-### Don'ts
-
-- Don't use vague descriptions like "good music"
-- Avoid conflicting style instructions
-- Don't expect perfection on the first try
-- Avoid overly complex prompts initially
-
-## Community & Support
-
-- **Official Documentation**: [MakeBestMusic Docs](https://makebestmusic.com/docs/getting-started/introduction)
-- **Music Gallery**: [Explore Creations](https://makebestmusic.com/app/create-music-new)
-- **Blog**: [Tips & Updates](https://makebestmusic.com)
-
-## Contributing
-
-This wiki is a community resource. Feel free to:
-
-- Report issues or suggest improvements
-- Share your prompt techniques and tips
-- Contribute tutorials and guides
-
-## License
-
-This documentation is provided for educational purposes. All rights to the MakeBestMusic platform belong to their respective owners.
-
----
-
-**Ready to create?** [Start Making Music Now](https://makebestmusic.com/app/create-music-new)
+Lyrics:
+[Intro]
+[Verse 1]
+Sunlight hits the open road...
+[Chorus]
+We're chasing golden skies tonight...
