@@ -1,10 +1,12 @@
 # Meta Tags Guide
 
-> Control song structure with special tags on [MakeBestMusic](https://makebestmusic.com)
+> Control song structure, vocals, and transitions with square-bracket meta tags on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-Meta tags are special markers you can use in your lyrics to guide the AI's interpretation and structure your songs more precisely.
+Meta tags are square-bracket (`[...]`) instructions placed inside the **Lyrics** box in **Custom Mode** on [MakeBestMusic](https://makebestmusic.com/). They guide song structure, transitions, featured instruments, and vocal delivery.
+
+> **Note:** Always place structural cues inside **square brackets** (`[...]`) rather than parentheses (`(...)`) so the AI treats them as production instructions instead of singing them as lyrics. Because generative models have natural variability, tags act as strong guidance rather than rigid rules.
 
 ## Structure Tags
 
@@ -13,274 +15,200 @@ Meta tags are special markers you can use in your lyrics to guide the AI's inter
 | Tag | Purpose | Usage |
 |-----|---------|-------|
 | `[Intro]` | Opening section | Beginning of song |
-| `[Verse]` | Story/narrative section | Main lyrical content |
-| `[Chorus]` | Hook/refrain | Repeated memorable part |
-| `[Bridge]` | Contrast section | Break from pattern |
+| `[Verse]` | Story / narrative section | Main lyrical content |
+| `[Pre-Chorus]` | Build to chorus | Creates anticipation |
+| `[Chorus]` | Hook / refrain | Repeated memorable part |
+| `[Interlude]` | Instrumental break | Musical breathing room |
+| `[Bridge]` | Contrast section | Shift in melody or mood |
 | `[Outro]` | Closing section | End of song |
 
-### Numbered Sections
+### Numbered Sections & Bar Lengths
 
-```
+You can number sections and specify bar counts directly inside brackets:
+
+```text
+[Intro 16bars]
+
 [Verse 1]
 First verse lyrics...
+
+[Interlude: 8bars]
 
 [Verse 2]
 Second verse lyrics...
 
-[Verse 3]
-Third verse lyrics...
+[Outro, Fade out]
 ```
 
-### Additional Structure Tags
+### Special Structural & Transitional Tags
 
 | Tag | Purpose | Description |
 |-----|---------|-------------|
-| `[Pre-Chorus]` | Build to chorus | Creates anticipation |
-| `[Post-Chorus]` | After chorus | Extends hook impact |
-| `[Interlude]` | Instrumental break | Musical breathing room |
-| `[Breakdown]` | Stripped section | Reduced instrumentation |
-| `[Build]` | Rising intensity | Energy increase |
-| `[Drop]` | Impact moment | Full energy release |
+| `[Hook]` | Catchy core phrase | Memorable centerpiece line |
+| `[Refrain]` | Repeated line | Recurring lyric anchor |
+| `[Build-up]` | Rising intensity | Energy increase before a drop |
+| `[Drop]` | Impact moment | Full beat and bass release |
+| `[Climax]` | Peak intensity | Highest emotional or dynamic point |
+| `[Break]` / `[Breakdown]` | Stripped section | Reduced instrumentation |
+| `[Sample Section]` | Sample highlight | Featured sampled motif |
+| `[Lead-in]` | Section intro | Short transition into next part |
+| `[Fade out]` | Smooth ending | Gradually lowers volume to end |
 
 ## Vocal Style Tags
 
-### Delivery Tags
+### Section Vocal & Delivery Tags
 
-| Tag | Effect | Best For |
-|-----|--------|----------|
-| `[Spoken]` | Speaking voice | Intros, interludes |
-| `[Whispered]` | Quiet, intimate | Emotional moments |
-| `[Belting]` | Powerful singing | Climactic moments |
-| `[Falsetto]` | High register | Emotional peaks |
-| `[Harmonies]` | Multiple voices | Choruses, emphasis |
+Combine vocal types inside section brackets (using colons `:`), or pair them with `Vocal Gender`:
 
-### Special Vocal Tags
+| Tag Example | Effect | Best For |
+|-------------|--------|----------|
+| `[Verse 1: female mezzo]` | Warm mid-range female lead | Storytelling verses |
+| `[Verse 2: male bass]` | Deep baritone/bass vocal | Grounded, dramatic verses |
+| `[Chorus: male & female duet]` | Two-voice duet | Emotional or anthemic hooks |
+| `[Chorus: mixed choir]` | Full layered choir | Epic or uplifting choruses |
+| `[Bridge: whispered]` | Quiet, intimate delivery | Stripped-back contrast |
+| `[Intro: spoken]` | Speaking voice | Narrative openings |
 
-```
-[Narration]
-Storytelling spoken word
+### Additional Vocal Cues
 
-[Recitation]
-Clear spoken delivery
-
-[Spoken Paragraph]
-Conversational speech
-
-[Sprechgesang]
-Speech-song hybrid
+```text
+[female lead vocal with backing choir]
+[teen lead vocal]
+[male choir]
+[Belting]
+[Falsetto]
 ```
 
-## Instrumental Tags
+## Instrumental & Solo Tags
 
 ### Cue Tags
 
 | Tag | Effect | Usage |
 |-----|--------|-------|
-| `[Instrumental]` | No vocals | Solo sections |
-| `[Guitar Solo]` | Featured guitar | Rock songs |
-| `[Piano Solo]` | Featured piano | Ballads |
-| `[Synth Solo]` | Electronic lead | Electronic music |
-| `[Drum Fill]` | Percussion break | Transitions |
+| `[Guitar solo]` | Featured guitar | Rock, country, or pop bridges |
+| `[Piano solo]` | Featured piano | Ballads and intros |
+| `[Synth solo]` | Electronic lead | Synth-pop and EDM breaks |
+| `[Drum Fill]` | Percussion break | High-energy transitions |
+| `[Instrumental]` | Instrumental break | Non-vocal interlude sections |
+
+*(Tip: To make an entire track with no vocals, switch the workspace toggle at the top from **Vocal Song** to **Instrumental**.)*
 
 ### Arrangement Tags
 
-```
+```text
 [Full Band]
-All instruments playing
-
 [Acoustic Only]
-Stripped to acoustic instruments
-
 [Strings]
-String section featured
-
 [Horns]
-Brass section featured
 ```
 
-## Dynamic Tags
+## Dynamic & Mood Tags
 
-### Energy Control
+### Energy & Tempo Cues
 
-| Tag | Energy Level | Description |
-|-----|--------------|-------------|
-| `[Soft]` | Low | Quiet, gentle |
-| `[Medium]` | Moderate | Normal level |
-| `[Loud]` | High | Powerful |
-| `[Building]` | Increasing | Rising energy |
-| `[Fading]` | Decreasing | Diminishing |
+| Tag | Effect | Description |
+|-----|--------|-------------|
+| `[Soft]` | Low energy | Quiet, gentle |
+| `[Building]` | Increasing | Rising arrangement |
+| `[Loud]` / `[Intense]` | High energy | Powerful, full-band impact |
+| `[Half Time]` | Half-time groove | Heavy, spacious rhythmic shift |
+| `[Double Time]` | Faster feel | Energetic rhythmic push |
 
-### Tempo Tags
+### Emotional Markers
 
-```
-[Slow Down]
-Decrease tempo
-
-[Speed Up]
-Increase tempo
-
-[Half Time]
-Feel slows by half
-
-[Double Time]
-Feel doubles in speed
-```
-
-## Emotional Tags
-
-### Mood Markers
-
-```
+```text
 [Emotional]
-Heightened feeling
-
-[Intense]
-Maximum energy
-
 [Calm]
-Peaceful, relaxed
-
 [Melancholic]
-Sad, reflective
-
 [Triumphant]
-Victorious, powerful
-```
-
-## Production Tags
-
-### Sound Quality
-
-```
-[Lo-Fi]
-Vintage, warm quality
-
-[Clean]
-Pristine production
-
-[Distorted]
-Gritty, affected
-
-[Reverb Heavy]
-Spacious, atmospheric
-
-[Dry]
-Minimal effects
 ```
 
 ## Using Tags Effectively
 
-### Placement
+### Placement & Colon Syntax
 
-Tags should appear on their own line before the relevant section:
+Place tags on their own line right above the lyrics they apply to, separating instrument or vocal details with colons (`:`) or commas (`,`):
 
-```
-[Verse 1]
+```text
+[Verse 1: acoustic guitar, soft female vocal]
 These are the verse lyrics
 Following the tag above
 
-[Chorus]
+[Chorus: full band, layered harmonies]
 This is the chorus part
 Hook and memorable lines
 ```
 
-### Combining Tags
-
-Layer tags for specific effects:
-
-```
-[Verse 1 - soft, acoustic only]
-Gentle opening lyrics...
-
-[Chorus - full band, powerful]
-Explosive hook here...
-
-[Bridge - whispered, minimal]
-Intimate moment...
-```
-
-### Descriptive Tags
-
-Add descriptions for clarity:
-
-```
-[Intro - atmospheric synths, building tension]
-(Instrumental)
-
-[Verse - conversational, storytelling]
-Let me tell you about...
-
-[Chorus - anthemic, sing-along]
-We are the champions...
-```
-
 ## Example: Fully Tagged Song
 
-```
-[Intro - ambient, mysterious]
-(Soft synth pads)
+```text
+[Intro 8bars: ambient synth pads, mysterious]
 
-[Verse 1 - soft, intimate]
+[Verse 1: soft piano, intimate female vocal]
 Walking through the empty streets tonight
 Stars above reflecting city lights
 Every step I take brings memories back
 Of the love we had, now faded to black
 
-[Pre-Chorus - building energy]
+[Pre-Chorus 1: building energy]
 But I know, somewhere deep inside
 There's a fire that refuses to hide
 
-[Chorus - full band, powerful, anthemic]
+[Chorus 1: full band, powerful, anthemic]
 Rise up from the ashes
 We won't be defined by our crashes
 Rise up, let them see
 Everything we're meant to be
 
-[Instrumental - guitar solo, emotional]
-(8 bars)
+[Interlude: 8bars, guitar solo, emotional]
 
-[Verse 2 - slightly stronger]
+[Verse 2: driving rhythm]
 Turning pain into something more
 Opening up every closed door
 What was broken now makes us whole
 Stronger spirit, untouchable soul
 
-[Pre-Chorus - building energy]
+[Pre-Chorus 2: building energy]
 And I know, without a doubt
 This is what life's all about
 
-[Chorus - full band, powerful, anthemic]
+[Chorus 2: full band, powerful, anthemic]
 Rise up from the ashes
 We won't be defined by our crashes
 Rise up, let them see
 Everything we're meant to be
 
-[Bridge - stripped, piano only, emotional peak]
+[Bridge: stripped back, piano only, emotional]
 We've come so far
 To become who we are
 No going back now
 We remember how
 
-[Final Chorus - maximum energy, choir harmonies]
-RISE UP from the ashes
+[Final Chorus: maximum intensity, mixed choir harmonies]
+Rise up from the ashes
 We won't be defined by our crashes
 Rise up, let them see
-Everything we're meant to be!
+Everything we're meant to be
 
-[Outro - fading, peaceful]
-(Gentle instrumental fade)
+[Outro, Fade out: gentle acoustic fade]
 ```
 
 ## Quick Reference
 
 | Category | Common Tags |
 |----------|-------------|
-| **Structure** | `[Verse]` `[Chorus]` `[Bridge]` `[Outro]` |
-| **Dynamics** | `[Soft]` `[Building]` `[Powerful]` |
-| **Vocals** | `[Spoken]` `[Whispered]` `[Harmonies]` |
-| **Instruments** | `[Instrumental]` `[Guitar Solo]` `[Acoustic]` |
-| **Production** | `[Lo-Fi]` `[Clean]` `[Reverb Heavy]` |
+| **Structure** | `[Intro]` `[Verse]` `[Pre-Chorus]` `[Chorus]` `[Bridge]` `[Outro]` |
+| **Transitions & Drops** | `[Build-up]` `[Drop]` `[Break]` `[Lead-in]` `[Fade out]` |
+| **Vocals** | `[male & female duet]` `[mixed choir]` `[Whispered]` `[Spoken]` |
+| **Instruments** | `[Guitar solo]` `[Piano solo]` `[Interlude: 8bars]` `[Acoustic Only]` |
+| **Dynamics** | `[Soft]` `[Building]` `[Intense]` `[Half Time]` |
+
+## Related Resources
+
+- **[AI Music Generator](https://makebestmusic.com/)** - Return to MakeBestMusic homepage
+- **[AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)** - Generate structured lyrics with section tags
+- **[Official Guide](https://makebestmusic.com/guide)** - Full documentation on Meta Tags, Styles, and `Extend Music`
 
 ---
 
-**Use these tags:** [Create Music](https://makebestmusic.com/app/create-music-new)
+**Use these tags:** [Open Create Music](https://makebestmusic.com/app/create-music-new)
