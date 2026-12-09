@@ -1,6 +1,6 @@
 # AI Music Generator - Complete Guide
 
-> Master the core [AI Music Generator](https://makebestmusic.com/app/create-music-new) on MakeBestMusic
+> Master the core [AI Music Generator](https://makebestmusic.com/) on MakeBestMusic
 
 ## Overview
 
@@ -202,7 +202,7 @@ Conclusion and fade...
 Let MakeBestMusic write for you:
 
 1. Click **"Make Random Lyrics"** for instant generation
-2. Use the [Lyrics Generator](https://makebestmusic.com/app/create-music-new) for themed content
+2. Use the [Lyrics Generator](https://makebestmusic.com/app/ai-lyrics-studio) for themed content
 3. Edit and refine AI suggestions
 
 ## Advanced Features
@@ -274,16 +274,16 @@ The AI Music Generator works seamlessly with:
 
 - **[Extend Music](./music-extension.md)** - Build longer songs
 - **[Voice Cover](./voice-cover.md)** - Apply custom voices
-- **[Music Mastering](https://makebestmusic.com/app/create-music-new)** - Professional polish
+- **[Music Mastering](https://makebestmusic.com/app/ai-mastering)** - Professional polish
 
 ## Quick Reference
 
 | Action | Link |
 |--------|------|
 | Generate Music | [Create Now](https://makebestmusic.com/app/create-music-new) |
-| Generate Lyrics | [Lyrics Tool](https://makebestmusic.com/app/create-music-new) |
-| Browse Examples | [Gallery](https://makebestmusic.com/app/create-music-new) |
-| Learn More | [Documentation](https://makebestmusic.com/docs/getting-started/introduction) |
+| Generate Lyrics | [Lyrics Tool](https://makebestmusic.com/ai-lyrics-studio) |
+| Browse Examples | [Gallery](https://makebestmusic.com/app/community) |
+| Learn More | [Documentation](https://makebestmusic.com/guide) |
 
 ---
 
