@@ -1,331 +1,226 @@
 # Advanced Techniques
 
-> Pro tips and advanced strategies for AI music generation on [MakeBestMusic](https://makebestmusic.com)
+> Pro tips and advanced production strategies on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-Take your AI music creation to the next level with these advanced techniques used by experienced creators on [MakeBestMusic](https://makebestmusic.com/app/create-music-new).
+Take your AI music production further with advanced **Custom Mode**, **Persona**, **Reference**, and post-production workflows on [MakeBestMusic](https://makebestmusic.com/).
 
 ## Custom Mode Mastery
 
 ### Full Control Workflow
 
-Use Custom Pro Mode for precise control:
+Use **Custom Mode** inside [Create Music](https://makebestmusic.com/app/create-music-new) for precise control:
 
-```
-1. Write complete, structured lyrics
-2. Specify detailed style parameters
-3. Define song structure with tags
-4. Control production elements
-5. Iterate based on results
-```
-
-### Separating Elements
-
-Prevent confusion by clearly defining each aspect:
-
-```
-Style: Heavy Metal
-Mood: Dark, Intense
-Key: B Minor
-Tempo: 140 BPM
-
-[This prevents AI from interpreting "Heavy Metal" as lyrics]
+```text
+1. Write structured lyrics with square-bracket meta tags
+2. Enter comma-separated attributes in Styles (Optional)
+3. Set Vocal Gender and v-Vox (or attach a Persona / Reference)
+4. Fine-tune Advanced Options (Exclude styles, Weirdness, Style Influence, Duration)
+5. Preview, regenerate weak chorus sections, and split stems if needed
 ```
 
 ### Comma Separation for Clarity
 
-When combining attributes:
+Always separate attributes with commas inside `Styles (Optional)`:
 
-```
-Gothic style, Alternative Metal, Ethereal timbre, String accents
-```
-
-vs.
-
-```
-Gothic style Alternative Metal with Ethereal timbre and String accents
+```text
+Gothic style, alternative metal, ethereal female vocal, dark string accents, 140 BPM, B minor
 ```
 
-The comma-separated version is clearer for the AI.
+Compare that with a long run-on sentence—comma-separated tags help the model parse genre, instruments, and tempo cleanly.
+
+### Using Advanced Options Effectively
+
+- **Exclude styles**: List instruments or genres you want to avoid (note: signature instruments tied closely to your main genre may still appear lightly).
+- **Weirdness (0%–100%)**: Higher values create more experimental chord progressions; extreme values may drift from your target style.
+- **Style Influence (0%–100%)**: Controls how strictly the track follows `Styles (Optional)`. Keep both `Style Influence` and `Audio Influence` **below 90%** in Reference mode to avoid audio distortion.
 
 ## Bracket Techniques
 
-### Section Instructions
+### Section & Colon Instructions
 
-```
-[First Verse - soft, building]
+Place tags on their own line using colons (`:`) inside square brackets:
+
+```text
+[Verse 1: soft acoustic guitar, building]
 Starting lyrics here...
 
-[Chorus - powerful, anthemic]
+[Chorus: full band, powerful, anthemic]
 Main hook here...
 
-[Bridge - stripped back, intimate]
+[Bridge: stripped back, intimate piano]
 Emotional pivot here...
 ```
 
-### Vocal Directions
+### Vocal & Choir Directions
 
-```
-[Female Ethereal Vocals]
+```text
+[Verse 1: female mezzo, ethereal]
 Floating on the wind...
 
-[Male Power Vocals]
+[Chorus: male bass, powerful]
 Rising from the ashes!
 
-[Duet - harmonizing]
+[Final Chorus: male & female duet, mixed choir]
 Together we stand...
 ```
 
-### Instrumental Cues
+### Instrumental & Transition Cues
 
-```
-[Guitar Solo - emotional, melodic]
-(Instrumental break)
+Keep instrumental cues inside square brackets (never parentheses) so they are not sung as lyrics:
 
-[Build - drums intensifying]
-(Rising energy)
+```text
+[Interlude: 8bars, guitar solo, emotional]
 
-[Drop - full band]
-(Impact moment)
+[Build-up: drums intensifying]
+
+[Drop: full band, heavy bass]
+
+[Outro, Fade out]
 ```
 
 ## Style Layering
 
-### Multi-Layer Descriptions
+### Multi-Layer `Styles (Optional)` Descriptions
 
-Create depth with layered styles:
+Layer genre, texture, and mix feel in one comma-separated line:
 
-```
-Primary: Indie folk foundation
-Secondary: Electronic ambient textures
-Accent: Orchestral string swells
-Production: Modern with vintage warmth
+```text
+Indie folk foundation, ambient electronic textures, orchestral string swells, warm vintage analog mix, 98 BPM
 ```
 
 ### Era Blending
 
-Combine different musical eras:
+Combine era cues cleanly:
 
-```
-1980s synth-pop meets modern bedroom pop
-Vintage analog warmth with contemporary production clarity
-Retro vocoder effects with current mixing techniques
+```text
+1980s synth-pop meets modern bedroom pop, warm analog synths, crisp modern drums, 116 BPM
 ```
 
-### Genre Fusion Formulas
+### Unified Genre Fusion Formulas
 
-| Base Genre | + | Addition | = | Result |
-|------------|---|----------|---|--------|
-| Folk | + | Electronic | = | Folktronica |
-| Rock | + | Orchestral | = | Symphonic Rock |
-| Hip-hop | + | Jazz | = | Jazz Rap |
-| Country | + | Pop Production | = | Country Pop |
-| R&B | + | Lo-fi | = | Chill R&B |
+Enter the **unified fusion genre** rather than stacking conflicting base genres:
 
-## Emotional Arc Construction
+| Base + Addition | Unified Style Cue to Enter |
+|-----------------|----------------------------|
+| Folk + Electronic | `Folktronica` |
+| Rock + Orchestral | `Symphonic Rock` |
+| Hip-Hop + Jazz | `Jazz Rap` |
+| Country + Pop | `Country Pop` |
+| R&B + Lo-Fi | `Chill R&B` |
 
-### Building Tension
+## Emotional Arc & Dynamic Contrast
 
-```
-[Verse 1 - whispered, intimate, sparse]
+### Building Tension Across Sections
+
+Use section tags in your **Lyrics** box to shape energy from verse to climax:
+
+```text
+[Intro 8bars: sparse, atmospheric]
+
+[Verse 1: whispered, intimate, acoustic guitar]
 Soft opening...
 
-[Verse 2 - slightly stronger, adding elements]
+[Verse 2: stronger vocal, light percussion]
 Building lyrics...
 
-[Pre-Chorus - rising energy, anticipation]
+[Pre-Chorus: rising energy, synth swells]
 Almost there...
 
-[Chorus - full release, powerful, all instruments]
+[Chorus: full band, powerful, layered harmonies]
 The payoff!
-```
 
-### Dynamic Contrast
+[Bridge: piano only, vulnerable]
+Quiet contrast...
 
-```
-Style instructions:
-- Verse: Stripped acoustic, single guitar
-- Chorus: Full band explosion, distorted guitars
-- Bridge: Piano only, most vulnerable
-- Final Chorus: Everything plus choir
+[Final Chorus: maximum intensity, choir]
+Climactic release!
+
+[Outro, Fade out]
 ```
 
 ## Lyric Engineering
 
 ### Syllable Optimization
 
-Match syllables to musical phrases:
+Match syllables to natural musical phrases:
 
-```
-Good (4-4-4-4 pattern):
-Walk-ing through the rain (5)
-Might need slight adjustment:
-Walk-in' through the rain (4)
-
-Perfect for 4/4 time signatures
+```text
+5 syllables (tight fit): Walking through the rain
+4 syllables (cleaner 4/4): Walkin' through the rain
 ```
 
 ### Phonetic Considerations
 
-Some sounds sing better:
-
 | Easier to Sing | Harder to Sing |
 |----------------|----------------|
-| Open vowels (ah, oh) | Closed consonants (ks, tch) |
-| Flowing syllables | Staccato clusters |
-| Common words | Technical terms |
-
-### Hook Psychology
-
-Effective hooks contain:
-
-```
-1. Repetition - memorable pattern
-2. Simplicity - easy to recall
-3. Emotion - feeling connection
-4. Rhythm - catchy timing
-5. Singability - natural flow
-```
+| Open vowels (`ah`, `oh`, `ay`) | Dense consonant clusters (`ks`, `tch`) |
+| Flowing two-syllable words | Tongue-twister technical terms |
+| Conversational phrasing | Overly long run-on lines |
 
 ## Production Specification
 
-### Detailed Mix Instructions
+Add concise mix and space cues directly inside `Styles (Optional)`:
 
-```
-Mix Style:
-- Vocals: Upfront, light compression, subtle doubling
-- Drums: Punchy but not overpowering
-- Bass: Warm, supporting vocals
-- Guitars: Panned left-right, moderate presence
-- Synths: Background texture, no competition with vocals
+```text
+Vocals forward, light compression, subtle vocal doubling, punchy drums, warm supporting bass
+Close intimate mix: dry vocals, minimal reverb
+Wide epic mix: lush hall reverb, wide stereo spread
+Vintage mix: warm tape saturation, live room ambience
 ```
 
-### Space and Depth
+## Copyright & Content Guidelines
 
-```
-Spatial Production:
-- Close/Intimate: Dry, minimal reverb
-- Wide/Epic: Large reverb, stereo spread
-- Vintage: Tape warmth, room ambience
-- Modern: Tight, controlled environment
-```
-
-### Dynamics Control
-
-```
-Verse: 60% intensity
-Pre-Chorus: 75% intensity, building
-Chorus: 100% intensity
-Bridge: 40% intensity (contrast)
-Final Chorus: 110% intensity (key change)
-```
-
-## Working with Content Guidelines
-
-### Creative Alternatives
-
-When standard lyrics might be filtered, use creative approaches:
-
-```
-Phonetic Alternatives:
-- Altered spellings that sound similar
-- Poetic substitutions
-- Implied meaning through context
-```
-
-### Context Adjustment
-
-Rephrasing can help:
-
-```
-Original: "Direct phrase"
-Adjusted: "Indirect but meaningful alternative"
-```
-
-### Combined Techniques
-
-Mix multiple approaches:
-
-```
-Letter replacement + rewording + context shift
-```
+- **Use owned or licensed audio**: When using **Reference**, **AI Voice Cover**, or **Split Music**, upload only your own recordings or licensed audio—avoid copyrighted commercial songs.
+- **Original concepts**: Write original lyrics and virtual artist concepts rather than imitating real-world celebrities.
 
 ## Iteration Strategies
 
 ### The Refinement Loop
 
-```
-Generate → Analyze → Identify → Adjust → Regenerate
-    ↑                                        ↓
-    ←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←
+```text
+Create -> Listen -> Identify Weak Sections -> Regenerate Chorus or Adjust Styles -> Finalize
 ```
 
-### What to Track
+### Section-Specific Chorus Regeneration
 
-After each generation, note:
-
-```
-✓ What worked well
-✗ What didn't work
-? What to try next
-```
+If your verses sound great but the hook falls flat, use **Chorus Regeneration** to re-roll only the chorus without losing your verse melody or groove.
 
 ### A/B Testing Prompts
 
-Create variations to find optimal settings:
+Test small, focused changes across versions:
 
-```
-Version A: "Upbeat pop, female vocals, acoustic"
-Version B: "Energetic pop, female voice, guitar-driven"
-Version C: "Cheerful pop, bright female singer, acoustic guitar"
-```
-
-## Multi-Song Projects
-
-### Album Consistency
-
-For cohesive projects:
-
-```
-Consistent Elements:
-- Same core style description
-- Similar tempo range
-- Unified vocal characteristics
-- Cohesive production style
-
-Variable Elements:
-- Individual song moods
-- Specific lyrical themes
-- Arrangement details
+```text
+Version A: Upbeat pop, female vocal, acoustic guitar, 120 BPM
+Version B: Energetic pop, bright female vocal, jangly electric guitar, 122 BPM
 ```
 
-### Theme Variations
+## Multi-Song Projects & Album Consistency
 
-Create variations on a theme:
+### Keeping a Consistent Sound Across Tracks
 
-```
-Core Song → Acoustic Version
-         → Extended Mix
-         → Stripped Remix
-         → Alternative Vocals
-```
+1. **Save a Persona**: Extract a vocal **Persona** from your favorite track or voice sample so every song on an EP shares the same singer.
+2. **Reuse Core Style Anchors**: Keep your primary genre, BPM range, and mix texture consistent across songs.
+3. **Use Reference Mode**: Condition new songs on an existing track's groove while keeping `Style Influence` and `Audio Influence` below 90%.
+4. **Export Stems for DAW Mixing**: Use [AI Stem Splitter](https://makebestmusic.com/app/split-music) (5-stem Normal or 12-stem Advanced) and [AI Mastering](https://makebestmusic.com/app/ai-mastering) to unify loudness across your project.
 
-## Quick Reference: Pro Commands
+## Quick Reference: Pro Techniques
 
-| Technique | How |
-|-----------|-----|
-| Section tags | `[Verse], [Chorus]` |
-| Vocal style | `[Female Ethereal Vocals]` |
-| Dynamics | `[Building], [Drop]` |
-| Clarity | Comma-separated attributes |
-| Contrast | Specify section differences |
-| Precision | Include BPM, key, mood |
+| Technique | How to Apply |
+|-----------|--------------|
+| Section & bar tags | `[Intro 8bars]`, `[Verse 1: acoustic]`, `[Outro, Fade out]` |
+| Vocal & choir tags | `[female mezzo]`, `[male & female duet]`, `[mixed choir]` |
+| Dynamics & drops | `[Build-up]`, `[Drop]`, `[Break]` |
+| Clean style parsing | Comma-separated tags in `Styles (Optional)` |
+| Album consistency | Reuse **Persona** + **Stem Splitter** + **AI Mastering** |
+
+## Related Resources
+
+- **[AI Music Generator](https://makebestmusic.com/)** - Return to MakeBestMusic homepage
+- **[Official Guide](https://makebestmusic.com/guide)** - Complete guide to Persona, Reference, Extend, and Meta Tags
+- **[All AI Music Tools](https://makebestmusic.com/online-tools)** - Explore Stem Splitter, AI Mastering, AI Cover, and Song Translator
 
 ---
 
-**Ready for advanced creation?** [Start Now](https://makebestmusic.com/app/create-music-new)
-
-More resources:
-- [Writing Prompts](./writing-prompts.md)
-- [Official How-To Guide](https://makebestmusic.com/docs/how-to/how-to-structure-prompts-for-makebestmusic-ai)
+**Ready for advanced creation?** [Open Create Music](https://makebestmusic.com/app/create-music-new)
