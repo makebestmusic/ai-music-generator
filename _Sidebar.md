@@ -2,6 +2,7 @@
 
 ## Home
 - [README](README.md)
+- [Wiki Home](Home.md)
 
 ## Getting Started
 - [Introduction](docs/getting-started/introduction.md)
@@ -34,6 +35,10 @@
 - [Glossary](docs/resources/glossary.md)
 
 ## External Links
-- [MakeBestMusic Website](https://makebestmusic.com)
+- [MakeBestMusic Website](https://makebestmusic.com/)
 - [Create Music](https://makebestmusic.com/app/create-music-new)
-- [Official Documentation](https://makebestmusic.com/docs/getting-started/introduction)
+- [AI Lyrics Studio](https://makebestmusic.com/app/ai-lyrics-studio)
+- [AI Voice Cover](https://makebestmusic.com/app/ai-cover)
+- [Community Gallery](https://makebestmusic.com/app/community)
+- [All AI Music Tools](https://makebestmusic.com/online-tools)
+- [Official Guide](https://makebestmusic.com/guide)
