@@ -1,322 +1,201 @@
 # Genre & Style Prompts
 
-> Ready-to-use prompts for every music genre on [MakeBestMusic](https://makebestmusic.com)
+> Ready-to-use `Styles (Optional)` prompts for every music genre on [MakeBestMusic](https://makebestmusic.com/)
 
 ## Overview
 
-This guide provides optimized prompts for various music genres. Use these as starting points and customize for your specific needs.
+This guide provides ready-to-paste style prompts for [MakeBestMusic](https://makebestmusic.com/). Open [Create Music](https://makebestmusic.com/app/create-music-new), switch to **Custom Mode**, and paste any comma-separated prompt below directly into the **`Styles (Optional)`** field.
+
+- **Vocals**: Choose male or female delivery using the **Vocal Gender** selector alongside your style tags.
+- **Instrumental Tracks**: Switch the top workspace toggle to **Instrumental** and remove vocal cues from the prompt.
 
 ## Pop Music
 
 ### Mainstream Pop
 
-```
-Style: Contemporary pop, radio-ready production
-Vocals: Clear, polished, with light auto-tune
-Instruments: Programmed drums, synth bass, bright synths, subtle guitar
-Tempo: 120 BPM, four-on-the-floor
-Mood: Catchy, uplifting, mainstream appeal
-Production: Highly polished, compressed, loud mix
+```text
+Contemporary pop, radio-ready production, clear polished vocal, synth bass, bright synths, programmed drums, subtle guitar, 120 BPM, four-on-the-floor, catchy uplifting mood
 ```
 
 ### Indie Pop
 
-```
-Style: Indie pop, bedroom production aesthetic
-Vocals: Natural, slightly lo-fi, intimate
-Instruments: Jangly guitar, warm synth pads, live drums
-Tempo: 115 BPM, relaxed groove
-Mood: Dreamy, nostalgic, introspective
-Production: Organic with electronic touches, room reverb
+```text
+Indie pop, bedroom aesthetic, natural intimate vocal, jangly guitar, warm synth pads, live drums, 115 BPM, relaxed groove, dreamy nostalgic room reverb
 ```
 
 ### Synth Pop
 
-```
-Style: Synth-pop, 80s-inspired
-Vocals: Processed, reverbed, chorus effect
-Instruments: Analog synths, drum machine, arpeggiated bass
-Tempo: 118 BPM, driving pulse
-Mood: Retro-futuristic, nocturnal, energetic
-Production: Bright, wide stereo, gated reverb
+```text
+Synth-pop, 80s-inspired, processed vocal with chorus and reverb, analog synths, drum machine, arpeggiated bass, 118 BPM, driving retro-futuristic pulse
 ```
 
 ### Power Pop
 
-```
-Style: Power pop, hook-driven
-Vocals: Strong, melodic, harmonized
-Instruments: Chiming guitars, punchy drums, prominent bass
-Tempo: 130 BPM, energetic
-Mood: Youthful, exuberant, anthem-like
-Production: Clean, powerful, radio-ready
+```text
+Power pop, hook-driven, strong harmonized vocal, chiming guitars, punchy drums, prominent bass, 130 BPM, energetic youthful anthem
 ```
 
 ## Rock Music
 
 ### Classic Rock
 
-```
-Style: Classic rock, 70s-inspired
-Vocals: Male, powerful, bluesy influence
-Instruments: Electric guitars, Hammond organ, driving drums
-Tempo: 120 BPM, groove-based
-Mood: Rebellious, free-spirited, timeless
-Production: Warm, analog, live feel
+```text
+Classic rock, 70s-inspired, powerful bluesy male vocal, electric guitars, Hammond organ, driving live drums, 120 BPM, warm analog groove
 ```
 
 ### Alternative Rock
 
-```
-Style: Alternative rock, 90s grunge influence
-Vocals: Raw, emotional, dynamic range
-Instruments: Distorted guitars, heavy bass, explosive drums
-Tempo: 110 BPM, pushing and pulling
-Mood: Angsty, introspective, powerful
-Production: Raw but clear, room sound
+```text
+Alternative rock, 90s grunge influence, raw emotional vocal, distorted guitars, heavy bass, explosive drums, 110 BPM, angsty dynamic room sound
 ```
 
 ### Indie Rock
 
-```
-Style: Indie rock, guitar-driven
-Vocals: Conversational, slightly nasal
-Instruments: Jangly guitars, steady bass, straightforward drums
-Tempo: 125 BPM, propulsive
-Mood: Thoughtful, literary, underground feel
-Production: Organic, band-in-a-room
+```text
+Indie rock, guitar-driven, conversational vocal, jangly guitars, steady bass, straightforward drums, 125 BPM, organic band-in-a-room feel
 ```
 
 ### Hard Rock
 
-```
-Style: Hard rock, heavy riffs
-Vocals: Powerful, gritty, soaring
-Instruments: Heavy guitars, thunderous drums, driving bass
-Tempo: 140 BPM, relentless energy
-Mood: Intense, aggressive, anthemic
-Production: Loud, punchy, in-your-face
+```text
+Hard rock, heavy guitar riffs, gritty soaring vocal, thunderous drums, driving bass, 140 BPM, intense loud anthemic mix
 ```
 
 ## Electronic Music
 
 ### House
 
-```
-Style: House music, dance-floor ready
-Vocals: Sampled, filtered, or none
-Instruments: Four-on-the-floor kick, hi-hats, synth stabs
-Tempo: 124 BPM, steady pulse
-Mood: Groovy, hypnotic, euphoric
-Production: Clean, pumping sidechain, wide stereo
+```text
+House music, dance-floor ready, filtered vocal chops, four-on-the-floor kick, crisp hi-hats, synth stabs, 124 BPM, pumping sidechain, groovy euphoric mood
 ```
 
 ### Techno
 
-```
-Style: Techno, industrial influence
-Vocals: None or processed snippets
-Instruments: Driving kick, metallic percussion, dark synths
-Tempo: 130 BPM, mechanical
-Mood: Dark, hypnotic, relentless
-Production: Massive, subby, warehouse sound
+```text
+Techno, industrial influence, driving kick drum, metallic percussion, dark analog synths, 130 BPM, relentless hypnotic warehouse sound
 ```
 
 ### Ambient
 
-```
-Style: Ambient electronic, atmospheric
-Vocals: None or ethereal samples
-Instruments: Pads, textures, subtle rhythms
-Tempo: 70 BPM or free-flowing
-Mood: Meditative, spacious, otherworldly
-Production: Reverb-heavy, immersive, detailed
+```text
+Ambient electronic, atmospheric pads, evolving textures, subtle pulse, 70 BPM, meditative spacious reverb-heavy soundscape
 ```
 
 ### Lo-Fi
 
-```
-Style: Lo-fi electronic, chill beats
-Vocals: Sampled jazz or none
-Instruments: Dusty drums, vinyl crackle, mellow keys
-Tempo: 80 BPM, laid-back
-Mood: Nostalgic, cozy, study-friendly
-Production: Warm, compressed, tape saturation
+```text
+Lo-fi beats, dusty drums, subtle vinyl crackle, mellow Rhodes keys, 80 BPM, laid-back nostalgic warm tape saturation
 ```
 
-### EDM/Dance
+### EDM / Dance
 
-```
-Style: EDM, festival-ready
-Vocals: Uplifting, processed, anthemic
-Instruments: Massive synths, punchy drums, build-ups
-Tempo: 128 BPM, high energy
-Mood: Euphoric, explosive, celebratory
-Production: Huge, compressed, maximum impact
+```text
+Festival EDM, uplifting anthemic vocal, massive supersaw synths, punchy drums, energetic build-up and drop, 128 BPM, euphoric high-impact mix
 ```
 
 ## R&B & Soul
 
 ### Contemporary R&B
 
-```
-Style: Modern R&B, smooth
-Vocals: Soulful, runs and riffs, emotional
-Instruments: Programmed drums, synth bass, lush keys
-Tempo: 85 BPM, laid-back groove
-Mood: Sensual, sophisticated, late-night
-Production: Polished, bass-heavy, intimate
+```text
+Modern R&B, smooth soulful vocal with runs, programmed drums, deep synth bass, lush keys, 85 BPM, sensual late-night polished groove
 ```
 
 ### Neo Soul
 
-```
-Style: Neo soul, organic feel
-Vocals: Natural, expressive, jazz-influenced
-Instruments: Rhodes piano, live bass, brushed drums
-Tempo: 90 BPM, relaxed pocket
-Mood: Warm, genuine, introspective
-Production: Vintage warmth, live performance feel
+```text
+Neo soul, expressive jazz-influenced vocal, warm Rhodes piano, live bass, brushed drums, 90 BPM, relaxed vintage pocket
 ```
 
 ### Classic Soul
 
-```
-Style: Classic soul, Motown-inspired
-Vocals: Powerful, emotionally charged
-Instruments: Horn section, rhythm guitar, driving drums
-Tempo: 110 BPM, tight groove
-Mood: Passionate, uplifting, timeless
-Production: Warm, punchy, classic sound
+```text
+Classic soul, Motown-inspired, powerful passionate vocal, horn section, rhythm guitar, tight driving drums, 110 BPM, warm punchy groove
 ```
 
 ## Hip-Hop
 
 ### Boom Bap
 
-```
-Style: Boom bap hip-hop, classic
-Vocals: Confident flow, rhythmic
-Instruments: Hard-hitting drums, chopped samples
-Tempo: 90 BPM, head-nodding
-Mood: Raw, street, authentic
-Production: Punchy, sample-based, vinyl warmth
+```text
+Boom bap hip-hop, confident rhythmic flow, hard-hitting drums, chopped vinyl samples, 90 BPM, raw authentic head-nodding groove
 ```
 
 ### Trap
 
-```
-Style: Trap, southern influence
-Vocals: Melodic or aggressive
-Instruments: 808 bass, hi-hat rolls, dark synths
-Tempo: 140 BPM (half-time feel)
-Mood: Dark, atmospheric, hard-hitting
-Production: Heavy bass, spacious, modern
+```text
+Trap, heavy 808 bass, rapid hi-hat rolls, dark atmospheric synths, melodic or aggressive vocal flow, 140 BPM half-time, hard-hitting modern mix
 ```
 
 ### Lo-Fi Hip-Hop
 
-```
-Style: Lo-fi hip-hop, chill
-Vocals: None or soft samples
-Instruments: Mellow keys, dusty drums, ambient textures
-Tempo: 75 BPM, relaxed
-Mood: Nostalgic, peaceful, introspective
-Production: Warm, vintage, bedroom quality
+```text
+Lo-fi hip-hop, chill mellow keys, dusty boom bap drums, ambient textures, 75 BPM, relaxed nostalgic vintage warmth
 ```
 
 ## Country
 
 ### Traditional Country
 
-```
-Style: Traditional country, classic Nashville
-Vocals: Twangy, storytelling, emotional
-Instruments: Steel guitar, fiddle, acoustic guitar
-Tempo: 100 BPM, steady two-step
-Mood: Honest, heartfelt, americana
-Production: Clean, natural, live feel
+```text
+Traditional country, classic Nashville, twangy storytelling vocal, pedal steel guitar, fiddle, acoustic guitar, 100 BPM, steady two-step live feel
 ```
 
 ### Country Pop
 
-```
-Style: Country pop, crossover appeal
-Vocals: Clear, radio-friendly, slight twang
-Instruments: Acoustic guitar, subtle pedal steel, pop drums
-Tempo: 115 BPM, driving
-Mood: Uplifting, relatable, mainstream
-Production: Polished, modern Nashville
+```text
+Country pop, crossover appeal, clear radio-friendly vocal, acoustic guitar, subtle pedal steel, modern pop drums, 115 BPM, uplifting driving mix
 ```
 
-### Americana/Folk Country
+### Americana / Folk Country
 
-```
-Style: Americana, folk-country
-Vocals: Natural, storytelling, authentic
-Instruments: Acoustic guitar, mandolin, upright bass
-Tempo: 95 BPM, organic rhythm
-Mood: Rootsy, authentic, literary
-Production: Organic, minimal processing
+```text
+Americana folk-country, natural storytelling vocal, acoustic guitar, mandolin, upright bass, 95 BPM, organic rootsy production
 ```
 
 ## Other Genres
 
 ### Jazz
 
-```
-Style: Jazz, sophisticated harmony
-Vocals: Smooth or none (instrumental)
-Instruments: Piano trio, subtle brass, brushed drums
-Tempo: 120 BPM, swinging
-Mood: Sophisticated, late-night, timeless
-Production: Live, roomy, natural dynamics
+```text
+Smooth jazz, sophisticated harmony, piano trio, subtle brass, brushed drums, 120 BPM, swinging late-night live room dynamics
 ```
 
-### Classical/Orchestral
+### Classical / Orchestral
 
-```
-Style: Orchestral, cinematic
-Vocals: None or operatic
-Instruments: Full orchestra, strings lead
-Tempo: Variable, dynamic
-Mood: Epic, emotional, dramatic
-Production: Concert hall, wide dynamic range
+```text
+Cinematic orchestral, sweeping strings lead, brass swells, expressive dynamics, epic dramatic concert hall sound
 ```
 
 ### Reggae
 
-```
-Style: Reggae, roots influence
-Vocals: Smooth, conscious
-Instruments: Rhythm guitar, bass heavy, organ
-Tempo: 75 BPM, laid-back
-Mood: Peaceful, positive, spiritual
-Production: Warm, bass-forward, dub effects
+```text
+Roots reggae, smooth conscious vocal, off-beat rhythm guitar, heavy sub-bass, organ skank, 75 BPM, laid-back dub warmth
 ```
 
 ### Metal
 
-```
-Style: Heavy metal, aggressive
-Vocals: Powerful, screaming sections
-Instruments: Heavy guitars, double kick drums, bass
-Tempo: 160 BPM, relentless
-Mood: Intense, aggressive, powerful
-Production: Heavy, compressed, wall of sound
+```text
+Heavy metal, aggressive distorted guitars, double kick drums, driving bass, intense soaring and screaming vocals, 160 BPM, wall-of-sound mix
 ```
 
 ## Quick Genre Reference
 
-| Genre | BPM Range | Key Elements |
-|-------|-----------|--------------|
-| Pop | 100-130 | Hooks, polish |
-| Rock | 110-140 | Guitars, energy |
-| Electronic | 120-140 | Beats, synths |
-| R&B | 70-100 | Groove, soul |
-| Hip-Hop | 70-90 | Flow, beats |
-| Country | 90-120 | Story, twang |
+| Genre | Typical BPM Range | Key Elements |
+|-------|-------------------|--------------|
+| Pop | 100–130 | Hooks, bright synths, polished mix |
+| Rock | 110–140 | Electric guitars, live drums, energy |
+| Electronic / EDM | 120–140 | Four-on-the-floor beats, synths, drops |
+| R&B / Soul | 70–110 | Groove, lush keys, vocal runs |
+| Hip-Hop / Trap | 70–95 (Boom Bap) / 130–150 (Trap) | Rhythmic flow, 808s or chopped samples |
+| Country | 90–120 | Storytelling, acoustic & steel guitar |
+
+## Related Resources
+
+- **[All AI Music Tools & Genres](https://makebestmusic.com/online-tools)** - Explore all 15+ dedicated genre generators
+- **[Official Guide](https://makebestmusic.com/guide)** - Learn meta tags, `Extend Music`, and `Reference` workflows
+- **[AI Music Generator](https://makebestmusic.com/)** - Return to MakeBestMusic homepage
 
 ---
 
-**Try these prompts:** [Create Music](https://makebestmusic.com/app/create-music-new)
+**Try these prompts:** [Open Create Music](https://makebestmusic.com/app/create-music-new)
